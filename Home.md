@@ -1,6 +1,5 @@
 # Welcome to the Comodines wiki!
 
-https://docs.google.com/spreadsheets/d/1pA9vwGNwoNqa5JY-tjyEaGz9XgVwm6ywlHnrAGjoc0Y/edit#gid=493622190
 Wiki for Mega Bomberman
 
 ![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
