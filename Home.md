@@ -4,5 +4,5 @@ Wiki for Mega Bomberman
 
 ![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
 
-![](https://www.google.com/search?q=bomberman+sprite+sheet&rlz=1C1GCEU_esES942ES942&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiXm7CawIDvAhUiyoUKHSzpADoQ_AUoAXoECBQQAw&biw=1536&bih=754&dpr=1.25#imgrc=5fJgCmcgsmFRuM)
+![](https://lh3.googleusercontent.com/proxy/8qcOOrUD_fhHfTK_8v6rcIgNF0y3Uu7lTWUVuzIzYd49UsfrrdADfHAaw1SPUz-3DLdzRm4e6UkDZsv-X24NHijHipXeDbZTiCwXt9ZYfSPVq6R9WFIcBx__3j6vF8ziUGCHS9IgCWATwA)
 
