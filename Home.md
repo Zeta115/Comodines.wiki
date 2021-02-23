@@ -1,4 +1,6 @@
-# Welcome to the Comodines wiki!
+# Mega Bomberman wiki
+
+
 https://docs.google.com/spreadsheets/d/1pA9vwGNwoNqa5JY-tjyEaGz9XgVwm6ywlHnrAGjoc0Y/edit#gid=493622190
 Wiki for Mega Bomberman
 
