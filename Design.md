@@ -5,7 +5,7 @@
 
 # Narrative Structure
 * [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
-* [Characters](https://github.com/Zeta115/Comodines/wiki/Design#charactersl)
+* [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
 
 ## Narrative
 The people of Planet Bomber lived in peace, protected by 5 spirits, until the evil Bagulaa and his army of robots invaded it. The images of the spirits, the source of the magical powers of the spirits, were destroyed, splitting Planet Bomber into 5 parts. 
