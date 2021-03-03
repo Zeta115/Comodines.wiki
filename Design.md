@@ -15,9 +15,9 @@ Here is where our main character Bomberman arrives to restore the images of the 
 ## Characters
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
-| col 1 is  |  left-aligned |     $1600    |
-| col 2 is  |    centered   |      $12     |
-| col 3 is  | right-aligned |      $1      |
+| ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/gifs/gifbomberman.gif)  |  Bomberman |     $1600    |
+|   |    centered   |      $12     |
+|   | right-aligned |      $1      |
 
 # Analysis of each level
 # Gameplay & mechanics
