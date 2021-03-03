@@ -15,9 +15,10 @@ Here is where our main character Bomberman arrives to restore the images of the 
 ## Characters
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
-| ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/gifs/gifbomberman.gif)  |  Bomberman |     $1600    |
-|   |    centered   |      $12     |
-|   | right-aligned |      $1      |
+| ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bomberman.png)  |  Bomberman |     ¿?    |
+| ![Count Komori](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/countkomori.png)  |    Count Komori|      ¿?     |
+| ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Robot 1 |      ¿?      |
+| ![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | Bunny |      ¿?      |
 
 # Analysis of each level
 # Gameplay & mechanics
