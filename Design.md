@@ -16,7 +16,7 @@ Here is where our main character Bomberman arrives to restore the images of the 
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bomberman.png)  |  Bomberman |     ¿?    |
-| ![Count Komori](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/countkomori.png)  |    Count Komori| Count Komori moves by flying in straight lines. When he begins to move or stops moving, he will pause to raise from or lower to the ground. While flying, he cannot be hit by explosions, and he will not harm Bomberman. Once he lands, he may trigger one of three abilities. |
+| ![Count Komori](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/countkomori.png)  |    Count Komori | ¿? |
 
 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | (Unknown) Robot 1 | This enemy does not attack, they appear in the first area of the game (jungle). Killing him will give the player 400 points. |
 | ![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | (Unknown) Bunny | This enemy does not attack, they appear in the same area with Robot 1. Killing him will give the player 100 points. |
