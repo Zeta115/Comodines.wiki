@@ -9,6 +9,7 @@
 
 ## Narrative
 The people of Planet Bomber lived in peace, protected by 5 spirits, until the evil Bagulaa and his army of robots invaded it. The images of the spirits, the source of the magical powers of the spirits, were destroyed, splitting Planet Bomber into 5 parts. 
+
 Here is where our main character Bomberman arrives to restore the images of the spirits and rebuild his planet.
 
 ## Characters
