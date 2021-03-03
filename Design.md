@@ -8,9 +8,7 @@
 * [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
 
 ## Narrative
-The people of Planet Bomber lived in peace, protected by 5 spirits, until the evil Bagulaa and his army of robots invaded it. The images of the spirits, the source of the magical powers of the spirits, were destroyed, splitting Planet Bomber into 5 parts. 
-
-Here is where our main character Bomberman arrives to restore the images of the spirits and rebuild his planet.
+Bomber Planet is a beautiful planet protected by five spirits. Buggler and his Robot Army arrive and destroyed the Spirit Pictures, the sources of the spirits' powers, breaking them into pieces and scattering the pieces. This disrupts the equilibrium of Bomber Planet and causes it to split into five pieces. Bomberman travels the planet, reassembling the Spirit Pictures and thereby restoring balance to the world.
 
 ## Characters
 | Character |      Name     |  Information |
