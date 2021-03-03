@@ -1,6 +1,6 @@
 * [Narrative Structure](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 * [Analysis of each level](https://github.com/Zeta115/Comodines/wiki/Design#analysis-of-each-level)
-* [Gameplay & mechanics](https://github.com/Zeta115/Comodines/wiki/Design#gameplay-&-mechanics)
+* [Gameplay and mechanics](https://github.com/Zeta115/Comodines/wiki/Design#gameplay-and-mechanics)
 * [Controls](https://github.com/Zeta115/Comodines/wiki/Design#controls)
 
 # Narrative Structure
@@ -21,5 +21,5 @@ Here is where our main character Bomberman arrives to restore the images of the 
 | ![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | Bunny |      ¿?      |
 
 # Analysis of each level
-# Gameplay & mechanics
+# Gameplay and mechanics
 # Controls
