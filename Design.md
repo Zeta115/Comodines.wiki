@@ -15,6 +15,9 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bomberman.png)  |  Bomberman |     ¿?    |
+| ![Bomberman black](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermanblack.png)  |  Bomberman (black) | This character can only be played in multiplayer mode. |
+| ![Bomberman green](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermangreen.png)  |  Bomberman (green) | This character can only be played in multiplayer mode. |
+| ![Bomberman red](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermanred.png)  |  Bomberman (red) | This character can only be played in multiplayer mode. |
 
 ### Enemies
 | Character |      Name     |  Information |
