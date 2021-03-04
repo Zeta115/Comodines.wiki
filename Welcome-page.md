@@ -7,7 +7,7 @@
 
 - [Welcome page]()
 
-- [Art]()
+- [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
 
 - [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 
