@@ -11,11 +11,11 @@
 
 - [Desing]()
 
-- UI
+- [UI]()
 
-- [Sounds]()
+- [Audio](https://github.com/Zeta115/Comodines/wiki/Audio#music)
 
-- General analysis
+- [General analysis]()
 
 
 
