@@ -1,7 +1,13 @@
 * [Conceptual Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
 * [Sprites](https://github.com/Zeta115/Comodines/wiki/Art#Sprites)
 * [World Art](https://github.com/Zeta115/Comodines/wiki/Art#World-Art)
- - [Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
+> - [Jammin Jungle](https://github.com/Zeta115/Comodines/wiki/Art#Jammin-Jungle)
+> - [Vexin Volcano](https://github.com/Zeta115/Comodines/wiki/Art#Vexin-Volcano)
+> - [Slammin Sea](https://github.com/Zeta115/Comodines/wiki/Art#Slammin-Sea)
+> - [Crankin Castle](https://github.com/Zeta115/Comodines/wiki/Art#Crankin-Castle)
+> - [Tharshin Tundra](https://github.com/Zeta115/Comodines/wiki/Art#Tharshin-Tundra)
+> - [Final Areaa](https://github.com/Zeta115/Comodines/wiki/Art#TFinal-Area)
+> - [Bosses](https://github.com/Zeta115/Comodines/wiki/Art#Bosses)
 
 # Conceptual Art 
 
