@@ -7,6 +7,8 @@
 
 - [Welcome page]()
 
+- [General analysis](https://github.com/Zeta115/Comodines/wiki/General-analysis#welcome-to-the-general-analysis-of-mega-bomberman)
+
 - [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
 
 - [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
@@ -14,8 +16,6 @@
 - [UI]()
 
 - [Audio](https://github.com/Zeta115/Comodines/wiki/Audio#music)
-
-- [General analysis](https://github.com/MaralGS)
 
 
 
