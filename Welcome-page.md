@@ -1,6 +1,8 @@
 
 Welcome to the welcoming page of the Mega Bomberman Wiki.
 
+![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
+
 Here is what you can find:
 
 - [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
@@ -13,7 +15,6 @@ Here is what you can find:
 
 - General analysis
 
-![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
 
 
 # Game description
@@ -25,3 +26,5 @@ The game contains a single player mode as well as multiplayer mode.
 In the single player mode the player must defeat diferent laberinth kind stages defeating his enemies in the way with bombs. The multiplayer mode is a competitive experience with the other players.
 
 In the Mega Drive verion some of the options un the multiplayer mode were deleted as well as replacing diferent soundtracks
+
+![](https://jumafas.files.wordpress.com/2009/01/bag2.png)
