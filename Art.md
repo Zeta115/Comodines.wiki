@@ -1,4 +1,4 @@
-* [Art](https://github.com/Zeta115/Comodines/wiki/Design#Conceptual-Art)
+* [Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
 
 # Conceptual Art 
 
