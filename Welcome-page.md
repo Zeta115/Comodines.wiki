@@ -7,13 +7,13 @@
 
 - [Welcome page]()
 
-- [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
+- [Art]()
 
-- [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
+- [Desing]()
 
 - UI
 
-- [Sounds](https://github.com/Zeta115/Comodines/wiki/Audio#music)
+- [Sounds]()
 
 - General analysis
 
