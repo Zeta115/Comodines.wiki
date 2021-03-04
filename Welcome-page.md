@@ -30,3 +30,8 @@ In the single player mode the player must defeat diferent laberinth kind stages 
 In the Mega Drive verion some of the options un the multiplayer mode were deleted as well as replacing diferent soundtracks
 
 ![](https://jumafas.files.wordpress.com/2009/01/bag2.png)
+
+
+## Team photo
+
+![](https://github.com/Zeta115/Comodines/blob/main/TeamPhoto/TeamPhoto.jpg)
