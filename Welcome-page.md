@@ -40,13 +40,19 @@ In the Mega Drive verion some of the options un the multiplayer mode were delete
 
 - [Alex Garcia Selma]()
 
+- UI & Audio pages creator.
+
 - [Pol Pallares Mur](https://github.com/Zeta115)
+
+-Welcome page & general analysis pages creator.
 
 - [Roger Rus](https://github.com/rusroger)
 
+- Desing page creator.
+
 - [Pol Maresch](https://github.com/rayolop20)
 
-
+- Art page creator.
 
 
 
