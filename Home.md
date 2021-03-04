@@ -5,7 +5,7 @@
 
 ### Here is what you can find:
 
-- [Welcome page]()
+- [Welcome page](https://github.com/Zeta115/Comodines/wiki#welcome-to-the-mega-bomberman-wiki)
 
 - [General analysis](https://github.com/Zeta115/Comodines/wiki/General-analysis#welcome-to-the-general-analysis-of-mega-bomberman)
 
