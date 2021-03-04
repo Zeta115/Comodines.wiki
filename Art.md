@@ -4,8 +4,8 @@ Mega Bomberman is a pixel art game made for Sega Megadrive. Its art reproduces a
 
 This game's art, is made for all audiences, having a colorfull world and enemies wich don't have a horrific aspect. Depending on which level you are at, the main colors will be different, the jungle for example, its representative color is green, blue for the sea, etc... Making  you feel in that location when you are playing the stage, at the same time in some biomes, the bombs have a special art effect when they explode, in the sea for example, they throw bubbles on the air. 
 
-*exemple image*
 
-Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), jungle, tundra, volcano, sea and castle. The enemies are diferent in every biome, for example on the sea, some enemies are fishes and the boss is a giant crab.
+
+Stages are based in a history where the world is destroyed in 5 parts (also known as biomes),Jammin jungle, Vexin volcano, slammin sea,crankin castle and tharshin tundra. The enemies are diferent in every biome, for example on the sea, some enemies are fishes and the boss is a giant crab.
 
 *exemple image*
