@@ -1,3 +1,5 @@
+* [Art](https://github.com/Zeta115/Comodines/wiki/Design#Conceptual-Art)
+
 # Conceptual Art 
 
 *Mega Bomberman* is a pixel art game made for Sega Megadrive. Its art reproduces a fantasy futuristic world where aliens use robots and other monsters to invade planets, with this we can see that the game is based in sci-fi movies of the 90's where aliens go to diferent planets to destroy them or to obtain something, in this case 5 spirits, and the hero (Bomberman), need to detroy the enemy minions (robots or monsters) and aliens (boses).
