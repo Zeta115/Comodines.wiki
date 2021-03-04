@@ -3,8 +3,6 @@ Welcome to the welcoming page of the Mega Bomberman Wiki.
 
 Here is what you can find:
 
-- Welcome page
-
 - Art
 
 - Desing
