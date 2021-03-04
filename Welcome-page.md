@@ -44,7 +44,7 @@ In the Mega Drive verion some of the options un the multiplayer mode were delete
 
 - [Pol Pallares Mur](https://github.com/Zeta115)
 
--Welcome page & general analysis pages creator.
+- Welcome page & general analysis pages creator.
 
 - [Roger Rus](https://github.com/rusroger)
 
