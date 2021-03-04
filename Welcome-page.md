@@ -5,7 +5,7 @@ Here is what you can find:
 
 - [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
 
-- Desing
+- [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 
 - UI
 
