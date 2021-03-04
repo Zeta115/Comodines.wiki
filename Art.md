@@ -34,4 +34,14 @@ The interior is decorated with woodwork showing the way, and the map is delimite
 
 ## Tharshin Tundra
 
- 
+This map represents an arctic. It is decorated with piles of snow and an ocean that delimits the map, the walls are white, representing piles of snow with Christmas trees on them, and the sea, painted in a blue color with white lines, representing conjellated waves, to indicate even more that we are in an icy landscape, there are penguins drawn on the sides above the piles of ice, animals that can only be seen in the arctic. Then, the ground is gray, implying that we are walking on ice roads with holes in it with stalactites. The map has snow blocks, holes in the ground and snowmen, where the blocks are not destructible elements and the snowmen are.
+
+## Final Area
+
+The last area is a ship, representing the alien ship of the invaders, the map is decorated with wood on the floor, and the walls are grids with engines inside, which indicates that they are the elements that make the ship work. Also, the floor is decorated with destructible boxes, and all mechanical elements such as gears or piles of scrap metal that can not be destroyed, but they make it even clearer that we are in some kind of vehicle, which in this case is a ship.
+
+## Bosses
+
+All the bosses are located in similar rooms, they are rooms with pillars representing temples, with stones in the middle that we cannot destroy. Each room has the most representative colors of each map. The only different boss room is that of the final boss, which instead of pillars, has wires on the walls, representing the control area of the alien ship.
+
+
