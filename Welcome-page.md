@@ -38,7 +38,7 @@ In the Mega Drive verion some of the options un the multiplayer mode were delete
 
 ### Names from left to right and Github accounts
 
-- [Alex Garcia Selma]()
+- [Alex Garcia Selma](https://github.com/MaralGS)
 
 - UI & Audio pages creator.
 
