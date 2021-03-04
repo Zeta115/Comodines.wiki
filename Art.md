@@ -14,7 +14,7 @@ Stages are based in a history where the world is destroyed in 5 parts (also know
 
 ![](https://i.pinimg.com/originals/af/bb/0c/afbb0c42c2b8f07ecb26442494f2f120.png)
 
-## Jammin Jungle
+### Jammin Jungle
 
 Jamming Jungle, represents a jungle where the machines have taken over and there are animals running everywhere, the map is drawn with leaves marking the boundaries of the map, the leaves are dark green, that indicates that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet ground, indicating that there is moisture on the map. some parts of the map are divided into two parts separated by a river, which are connected by a river.
 
