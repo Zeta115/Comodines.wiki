@@ -1,7 +1,7 @@
 * [Conceptual Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
 * [Sprites](https://github.com/Zeta115/Comodines/wiki/Art#Sprites)
 * [World Art](https://github.com/Zeta115/Comodines/wiki/Art#World-Art)
- ** [Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
+-[Art](https://github.com/Zeta115/Comodines/wiki/Art#Conceptual-Art)
 
 # Conceptual Art 
 
