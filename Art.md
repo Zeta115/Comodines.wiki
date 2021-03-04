@@ -1,6 +1,6 @@
 # Conceptual Art 
 
-Mega Bomberman is a pixel art game made for Sega Megadrive. Its art reproduces a fantasy futuristic world where aliens use robots and other monsters to invade planets, with this we can see that the game is based in sci-fi movies of the 90's where aliens go to diferent planets to destroy them or to obtain something, in this case 5 spirits, and the hero (Bomberman), need to detroy the enemy minions (robots or monsters) and aliens (boses).
+*Mega Bomberman* is a pixel art game made for Sega Megadrive. Its art reproduces a fantasy futuristic world where aliens use robots and other monsters to invade planets, with this we can see that the game is based in sci-fi movies of the 90's where aliens go to diferent planets to destroy them or to obtain something, in this case 5 spirits, and the hero (Bomberman), need to detroy the enemy minions (robots or monsters) and aliens (boses).
 
 This game's art, is made for all audiences, having a colorfull world and enemies wich don't have a horrific aspect. Depending on which level you are at, the main colors will be different, the jungle for example, its representative color is green, blue for the sea, etc... Making  you feel in that location when you are playing the stage, at the same time, some biomes have a special art effects, in the sea for example, they throw bubbles on the air when one object is destroyed. 
 
@@ -10,9 +10,9 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 
 # World Art
 
-Stages are based in a history where the world is destroyed in 5 parts (also known as biomes),Jammin jungle, Vexin volcano, slammin sea,crankin castle and tharshin tundra, as before mentioned, some bioms have special effects or specials features.
+Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin jungle, Vexin volcano, slammin sea, crankin castle and tharshin tundra*, as before mentioned, some bioms have special effects or specials features.
+
+![](https://i.pinimg.com/originals/af/bb/0c/afbb0c42c2b8f07ecb26442494f2f120.png)
 
 ## Jammin jungle
 
-
-*exemple image*
