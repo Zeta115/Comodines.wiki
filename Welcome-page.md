@@ -35,3 +35,18 @@ In the Mega Drive verion some of the options un the multiplayer mode were delete
 ## Team photo
 
 ![](https://github.com/Zeta115/Comodines/blob/main/TeamPhoto/TeamPhoto.jpg)
+
+### Names from left to right and Github accounts
+
+- [Alex Garcia Selma]()
+
+- [Pol Pallares Mur](https://github.com/Zeta115)
+
+- [Roger Rus](https://github.com/rusroger)
+
+- [Pol Maresch](https://github.com/rayolop20)
+
+
+
+
+
