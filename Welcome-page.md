@@ -9,7 +9,7 @@ Here is what you can find:
 
 - UI
 
-- Sounds
+- [Sounds](https://github.com/Zeta115/Comodines/wiki/Audio#music)
 
 - General analysis
 
