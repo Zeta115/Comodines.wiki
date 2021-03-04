@@ -9,7 +9,7 @@
 
 - [Art]()
 
-- [Desing]()
+- [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 
 - [UI]()
 
