@@ -1,11 +1,12 @@
 
-Welcome to the Mega Bomberman Wiki.
+# Welcome to the Mega Bomberman Wiki.
 
 ![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
 
-Here is what you can find:
+### Here is what you can find:
 
--[Welcome page]()
+- [Welcome page]()
+
 - [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
 
 - [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
