@@ -10,7 +10,7 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 
 # World Art
 
-Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin jungle, Vexin volcano, slammin sea, crankin castle and tharshin tundra*, then the game haver a final area what its not inside the bomberman world, as before mentioned, some bioms have special effects or specials features.
+Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin Jungle, Vexin Volcano, Slammin Sea, Crankin Castle and Tharshin Tundra*, then the game haver a final area what its not inside the bomberman world, as before mentioned, some bioms have special effects or specials features.
 
 ![](https://i.pinimg.com/originals/af/bb/0c/afbb0c42c2b8f07ecb26442494f2f120.png)
 
@@ -26,9 +26,12 @@ This map represents represents a mine that is inside a volcano, where there are 
 
 This map represents a polluted ocean, this can be known thanks to the fact that the destructible objects are cans, implying the pollution of the ocean. The map is limited by marine rocks painted dark blue, and the ground, white with blue marks, the white color represents the sand of the bottom of the sea, which is white by the sun's rays that hit the waves, and its blue stripes represent the waves of the sea above. The map is decorated with green shells and rocks, and red corals on the rocks. The green on the shells and rocks represents the life of the ocean, which is algae that have painted the shells a greenish color, implying that it is a living ocean.
 
-## crankin castle
+## Crankin Castle
 
 The castle can be separated into 2 parts, the exterior and interior of the castle. The exterior of the castle is drawn with brown walls and green gardens, with stairs that connect areas with others, the walls of the castle, have small square shaped holes, to represent walls (like the Chinese wall) of a castle. The garden has barrels, rocks and trees, where the barrels are destructible and the rocks and trees are not.
 
 The interior is decorated with woodwork showing the way, and the map is delimited by giant barrels with bats on top. The bats indicate that the castle is owned by a vampire. Like the exterior, the interior is decorated with boxes and rocks, which perform the same function as the exterior. 
 
+## Tharshin Tundra
+
+ 
