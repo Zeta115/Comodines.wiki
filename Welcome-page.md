@@ -15,3 +15,13 @@ Here is what you can find:
 
 ![](https://www.retroplace.com/pics/genesis/packshots/37465--mega-bomberman.png)
 
+
+# Game description
+
+Originaly released as "Bomberman '94" for the PC-Engine only in Japan, it would be launched globaly as "Mega Bomberman" converted to the "Mega Drive" one year later.
+
+The game contains a single player mode as well as multiplayer mode.
+
+In the single player mode the player must defeat diferent laberinth kind stages defeating his enemies in the way with bombs. The multiplayer mode is a competitive experience with the other players.
+
+In the Mega Drive verion some of the options un the multiplayer mode were deleted as well as replacing diferent soundtracks
