@@ -10,11 +10,17 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 
 # World Art
 
-Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin jungle, Vexin volcano, slammin sea, crankin castle and tharshin tundra*, as before mentioned, some bioms have special effects or specials features.
+Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin jungle, Vexin volcano, slammin sea, crankin castle and tharshin tundra*, then the game haver a final area what its not inside the bomberman world, as before mentioned, some bioms have special effects or specials features.
 
 ![](https://i.pinimg.com/originals/af/bb/0c/afbb0c42c2b8f07ecb26442494f2f120.png)
 
-## Jammin jungle
+## Jammin Jungle
 
-Jamming Jungle, represents a jungle where the machines have taken control and there are animals running everywhere, the map is drawn with leaves marking the limits of the map, the leaves are dark green, that's indicate that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet land, implying that there is moisture on the map.
+Jamming Jungle, represents a jungle where the machines have taken over and there are animals running everywhere, the map is drawn with leaves marking the boundaries of the map, the leaves are dark green, that indicates that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet ground, indicating that there is moisture on the map.
+
+## Vexin Volcano
+
+This map represents represents a mine that is inside a volcano, where there are train tracks and wagons to move around. The map's main colors are orange and brown, the dark orange is used for the rocks, which limit the walls and surfaces that you can not pass through, and the light orange, are the destructible elements of the map, which in this case are the boxes. Then, the ground is painted in a dark brown color, darker than in the jungle, where this gives us to indicate that we are stepping on rocks, and not mud.
+
+## Slammin Sea
 
