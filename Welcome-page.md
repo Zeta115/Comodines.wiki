@@ -3,7 +3,7 @@ Welcome to the welcoming page of the Mega Bomberman Wiki.
 
 Here is what you can find:
 
-- Art
+- [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
 
 - Desing
 
