@@ -42,18 +42,23 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 # Gameplay and mechanics
 # Controls
 ![Megadrive controller](https://github.com/Zeta115/Comodines/blob/main/Images/wiki/controls.png)
-### 1. Directional button (D-Button)
+
+**1. Directional button (D-Button)**
 * Moves Bomberman around game screens.
 * Toggles through choices on menu screens.
-### 2. Start
+
+**2. Start**
 * Enters selections on menu screens.
-### 3. Button A
+
+**3. Button A**
 * Stops movement fo kicked bombs.
-### 4. Button B
+
+**4. Button B**
 * Performs special Bomberman abilities received from picking up special items.
 * When Bomberman is riding a Louie, performs that Louie's special skills.
 * Cancels selections on menu screens.
-### 5. Button C
+
+**5. Button C**
 * Sets bombs at Bomberman's feet.
 * Guides Line Bombs.
 * Enters selections on menu screens.
