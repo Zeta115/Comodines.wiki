@@ -19,7 +19,37 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 
 # Sprites
  
- You can see all the sprites [here](https://github.com/Zeta115/Comodines/tree/main/Sprites/Bomberman%20Sprites%20that%20we%20use)
+ You can see all the sprites[here](https://github.com/Zeta115/Comodines/tree/main/Sprites/Bomberman%20Sprites%20that%20we%20use)
+
+ The sprites are separated in 7 different carpets: *Bomberman, Boss, Effects, Enemies, Hud, Map and Special elements*.
+
+### Bomberman
+Here are all sprites of the main character (bomberman), here you can see bomberman sprites, bomberman with a ship and the Kangaroos sprites, separated in colors.
+
+### Boss
+
+In Boss carpet are the bosse that we use for the game, here you can see banana Boss and monkey who controls banana.
+
+### Effects
+
+In Effects you can see the fire, flower dead destroyed and objects destroyeds sprites.
+
+### Enemies
+
+In enemies are all the enemies on the first statge, that we are going to reproduce for the game, witn all his sprites.
+
+### Hud
+
+Here are all elements that indicates somethings, the main menu, the information bars... you can see one bomberman sprite, but this is used for end screen.
+
+### Map
+
+In that carpet can we find the maps we are going to use, information map, Jungle stage maps and final Boss.
+
+### Special elements
+
+Here we find all elements that are specials like coins, bombs, power ups and more.
+
 # World Art
 
 Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin Jungle, Vexin Volcano, Slammin Sea, Crankin Castle and Tharshin Tundra*, then the game haver a final area what its not inside the bomberman world, as before mentioned, some bioms have special effects or specials features.
