@@ -8,3 +8,4 @@ This game works the same way as other Bombermans with a rectangular screen and v
 
 The game has two modes: The normal mode where you have to follow a history or the Battle mode, in this mode multiplayer is active and up to 4 players can play simoultaneusly, in fact there's two modes in multiplayer, an all out batle with only one player remaining or the team mode with the same objective: surviving until the end of the match.
 
+# Tecnical profile and hardware
