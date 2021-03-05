@@ -27,7 +27,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Bo bo](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bo-bo.png)  | Bo-bo | ¿? |
 | ![Bird](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird.png)  | Bird Enemy | ¿? |
 | ![Bird2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird2.png)  | Bird Enemy 2 | ¿? |
-| ![Enemy 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Enemy 1 | ¿? |
+| ![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Mouse | ¿? |
 | ![Enemy 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy2.png)  | Enemy 2 | ¿? |
 | ![Enemy 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy3.png)  | Enemy 3 | ¿? |
 | ![Ghost](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/ghost.png)  | Ghost | ¿? |
