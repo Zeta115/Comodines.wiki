@@ -21,7 +21,7 @@ This game's art, is made for all audiences, having a colorfull world and enemies
  
  You can see all the sprites [here](https://github.com/Zeta115/Comodines/tree/main/Sprites/Bomberman%20Sprites%20that%20we%20use)
 
- The sprites are separated in 7 different carpets: *Bomberman, Boss, Effects, Enemies, Hud, Map and Special elements*.
+ The sprites are separated in 7 different carpets: -Bomberman, Boss, Effects, Enemies, Hud, Map and Special elements-.
 
 ### Bomberman
 Here are all sprites of the main character (bomberman), here you can see bomberman sprites, bomberman with a ship and the Kangaroos sprites, separated in colors.
