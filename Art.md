@@ -69,11 +69,12 @@ The last area is a ship, representing the alien ship of the invaders, the map is
 
 All the bosses are located in similar rooms, they are rooms with pillars representing temples, with stones in the middle that we cannot destroy. Each room has the most representative colors of each map. The only different boss room is that of the final boss, which instead of pillars, has wires on the walls, representing the control area of the alien ship.
 
+
+
+###Regular boss Room
+
 ![](https://i.pinimg.com/originals/7e/d8/fa/7ed8fa61c5315f49c96ee8c04a7929c5.png)
 
-Regular boss Room
+###Final boss Room
 
 ![](https://i.pinimg.com/564x/83/f2/de/83f2de86156ac9032d8f38ee35a19f1a.jpg)
-
-Final boss Room
-
