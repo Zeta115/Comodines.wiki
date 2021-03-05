@@ -18,6 +18,8 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 ![](https://i.pinimg.com/originals/56/b5/b6/56b5b6a0f3c77a3fd1188d84bda75cd9.png)
 
 # Sprites
+ 
+ You can see all the sprites Here
 
 # World Art
 
@@ -36,6 +38,8 @@ This map represents represents a mine that is inside a volcano, where there are 
 ## Slammin Sea
 
 This map represents a polluted ocean, this can be known thanks to the fact that the destructible objects are cans, implying the pollution of the ocean. The map is limited by marine rocks painted dark blue, and the ground, white with blue marks, the white color represents the sand of the bottom of the sea, which is white by the sun's rays that hit the waves, and its blue stripes represent the waves of the sea above. The map is decorated with green shells and rocks, and red corals on the rocks. The green on the shells and rocks represents the life of the ocean, which is algae that have painted the shells a greenish color, implying that it is a living ocean.
+
+![](https://i.pinimg.com/564x/4e/b7/6a/4eb76a2ad4d5744e8a36e1c7b0c7b929.jpg)
 
 ## Crankin Castle
 
