@@ -71,10 +71,10 @@ All the bosses are located in similar rooms, they are rooms with pillars represe
 
 
 
-###Regular boss Room
+### Regular boss Room
 
 ![](https://i.pinimg.com/originals/7e/d8/fa/7ed8fa61c5315f49c96ee8c04a7929c5.png)
 
-###Final boss Room
+### Final boss Room
 
 ![](https://i.pinimg.com/564x/83/f2/de/83f2de86156ac9032d8f38ee35a19f1a.jpg)
