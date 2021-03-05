@@ -19,8 +19,7 @@ This game's art, is made for all audiences, having a colorfull world and enemies
 
 # Sprites
  
- You can see all the sprites Here
-
+ You can see all the sprites [here](https://github.com/Zeta115/Comodines/tree/main/Sprites/Bomberman%20Sprites%20that%20we%20use)
 # World Art
 
 Stages are based in a history where the world is destroyed in 5 parts (also known as biomes), *Jammin Jungle, Vexin Volcano, Slammin Sea, Crankin Castle and Tharshin Tundra*, then the game haver a final area what its not inside the bomberman world, as before mentioned, some bioms have special effects or specials features.
