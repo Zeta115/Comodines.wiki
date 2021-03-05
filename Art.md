@@ -53,7 +53,7 @@ The interior is decorated with woodwork showing the way, and the map is delimite
 
 #### Castle garden
 
-![](https://i.pinimg.com/564x/a0/db/d2/a0dbd2f78b513242aec06ae0ec373c44.jpg)
+![](https://i.pinimg.com/originals/60/c7/dc/60c7dc84f9ae60e6f0032300a8642c4a.png)
 
 #### inside Castle
 
