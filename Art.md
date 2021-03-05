@@ -51,11 +51,11 @@ The castle can be separated into 2 parts, the exterior and interior of the castl
 
 The interior is decorated with woodwork showing the way, and the map is delimited by giant barrels with bats on top. The bats indicate that the castle is owned by a vampire. Like the exterior, the interior is decorated with boxes and rocks, which perform the same function as the exterior. 
 
-#### Castle Garden
+### Castle Garden
 
 ![](https://i.pinimg.com/originals/60/c7/dc/60c7dc84f9ae60e6f0032300a8642c4a.png)
 
-#### Inside Castle
+### Inside Castle
 
 ![](https://i.pinimg.com/originals/a9/5f/2a/a95f2a302a5261351a2d7a1078560a23.png)
 
@@ -75,10 +75,10 @@ The last area is a ship, representing the alien ship of the invaders, the map is
 
 All the bosses are located in similar rooms, they are rooms with pillars representing temples, with stones in the middle that we cannot destroy. Each room has the most representative colors of each map. The only different boss room is that of the final boss, which instead of pillars, has wires on the walls, representing the control area of the alien ship.
 
-#### Regular boss Room
+### Regular boss Room
 
 ![](https://i.pinimg.com/originals/7e/d8/fa/7ed8fa61c5315f49c96ee8c04a7929c5.png)
 
-#### Final boss Room
+### Final boss Room
 
 ![](https://i.pinimg.com/564x/83/f2/de/83f2de86156ac9032d8f38ee35a19f1a.jpg)
