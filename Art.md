@@ -31,9 +31,13 @@ Stages are based in a history where the world is destroyed in 5 parts (also know
 
 Jamming Jungle, represents a jungle where the machines have taken over and there are animals running everywhere, the map is drawn with leaves marking the boundaries of the map, the leaves are dark green, that indicates that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet ground, indicating that there is moisture on the map. some parts of the map are divided into two parts separated by a river, which are connected by a river.
 
+![](https://i.pinimg.com/564x/f1/3a/3f/f13a3fe9a19cbd81a6c100167f1887d1.jpg)
+
 ## Vexin Volcano
 
 This map represents represents a mine that is inside a volcano, where there are train tracks and wagons to move around. The map's main colors are orange and brown, the dark orange is used for the rocks, which limit the walls and surfaces that you can not pass through, and the light orange, are the destructible elements of the map, which in this case are the boxes. Then, the ground is painted in a dark brown color, darker than in the jungle, where this gives us to indicate that we are stepping on rocks, and not mud. To indicate that you are inside a volcano, some rocks, on the map, have red color on them, representing lava, and at the same time, there are mini volcanoes inside the map.
+
+![](https://i.pinimg.com/originals/a0/db/d2/a0dbd2f78b513242aec06ae0ec373c44.png)
 
 ## Slammin Sea
 
@@ -47,16 +51,29 @@ The castle can be separated into 2 parts, the exterior and interior of the castl
 
 The interior is decorated with woodwork showing the way, and the map is delimited by giant barrels with bats on top. The bats indicate that the castle is owned by a vampire. Like the exterior, the interior is decorated with boxes and rocks, which perform the same function as the exterior. 
 
+![](https://i.pinimg.com/564x/a0/db/d2/a0dbd2f78b513242aec06ae0ec373c44.jpg)
+
 ## Tharshin Tundra
 
 This map represents an arctic. It is decorated with piles of snow and an ocean that delimits the map, the walls are white, representing piles of snow with Christmas trees on them, and the sea, painted in a blue color with white lines, representing conjellated waves, to indicate even more that we are in an icy landscape, there are penguins drawn on the sides above the piles of ice, animals that can only be seen in the arctic. Then, the ground is gray, implying that we are walking on ice roads with holes in it with stalactites. The map has snow blocks, holes in the ground and snowmen, where the blocks are not destructible elements and the snowmen are.
+
+![](https://i.pinimg.com/564x/5f/b2/79/5fb2795fdba999b151256bf44f09c829.jpg)
 
 ## Final Area
 
 The last area is a ship, representing the alien ship of the invaders, the map is decorated with wood on the floor, and the walls are grids with engines inside, which indicates that they are the elements that make the ship work. Also, the floor is decorated with destructible boxes, and all mechanical elements such as gears or piles of scrap metal that can not be destroyed, but they make it even clearer that we are in some kind of vehicle, which in this case is a ship.
 
+![](https://i.pinimg.com/originals/64/84/f6/6484f67fc5fbf92b03019c62081a4988.png)
+
 ## Bosses
 
 All the bosses are located in similar rooms, they are rooms with pillars representing temples, with stones in the middle that we cannot destroy. Each room has the most representative colors of each map. The only different boss room is that of the final boss, which instead of pillars, has wires on the walls, representing the control area of the alien ship.
 
+![](https://i.pinimg.com/originals/7e/d8/fa/7ed8fa61c5315f49c96ee8c04a7929c5.png)
+
+Regular boss Room
+
+![](https://i.pinimg.com/564x/83/f2/de/83f2de86156ac9032d8f38ee35a19f1a.jpg)
+
+Final boss Room
 
