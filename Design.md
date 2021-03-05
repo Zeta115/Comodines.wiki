@@ -41,9 +41,23 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 # Analysis of each level
 # Gameplay and mechanics
 # Controls
+![Megadrive controller](https://github.com/Zeta115/Comodines/blob/main/Images/wiki/controls.png)
+### 1. Directional button (D-Button)
+* Moves Bomberman around game screens.
+* Toggles through choices on menu screens.
+### 2. Start
+* Enters selections on menu screens.
+### 3. Button A
+* Stops movement fo kicked bombs.
+### 4. Button B
+* Performs special Bomberman abilities received from picking up special items.
+* When Bomberman is riding a Louie, performs that Louie's special skills.
+* Cancels selections on menu screens.
+### 5. Button C
+* Sets bombs at Bomberman's feet.
+* Guides Line Bombs.
+* Enters selections on menu screens.
 
-* Arrows
-* C -> Bomb
-* Enter --> Start / Pause
+
 
 _**1.**_ Count Komori flaps his wings quickly, causing Bomberman to slowly slide away from him. Bombs are not affected by this ability. _**2.**_ Count Komori transforms into four Komori enemy characters. Three of the Komori are fake duplicates, which will disappear when blasted. The fourth is the real Count Komori, indicated by his angry expression. When blasted, any remaining fake Komori will disappear, and the boss will revert to his large form. _**3.**_ Count Komori holds one or both wings in front of himself, then swings it, issuing a beam attack. If only one wing is used, three bat-shaped beams are emitted on that side of his body in a spread shot - one moving straight down and the other two moving in straight angles approaching 45 degrees. If both wings are used, six beams are fired. Only the very center of a beam is dangerous, allowing Bomberman to dodge between them.
