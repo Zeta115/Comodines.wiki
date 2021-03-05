@@ -75,6 +75,7 @@ The multiple codes for the following levels represent the respective sections of
 * **0515** - Final Level
 
 # Gameplay and mechanics
+## Items
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)  | Bomb | Increases the number of bombs you can lay at any one time by one. |
