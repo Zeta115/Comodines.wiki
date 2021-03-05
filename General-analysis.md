@@ -1,6 +1,6 @@
 ### Welcome to the General analysis of Mega Bomberman
 
-Mega Bomberman is a game programed,published and distributed by Hundson Soft for the TurboGrafx-16 in 1993 by the name of Bomberman '94, the version for the Mega Drive by the name of Mega Bomberman would arrive on a later date in 1994, yhis version was programed by Westone and published by Sega.
+Mega Bomberman is an action/maze like game. Programed, published and distributed by Hundson Soft for the TurboGrafx-16 in 1993 by the name of Bomberman '94, the version for the Mega Drive by the name of Mega Bomberman would arrive on a later date in 1994, yhis version was programed by Westone and published by Sega.
 
 ![](https://image.jimcdn.com/app/cms/image/transf/none/path/s02b1b9f4342d557e/image/ib14156cdba053ad4/version/1401219889/image.jpg)
 
