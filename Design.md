@@ -42,8 +42,8 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 # Gameplay and mechanics
 # Controls
 
-Arrows
-C -> Bomb
-Enter --> Start / Pause
+* Arrows
+* C -> Bomb
+* Enter --> Start / Pause
 
 _**1.**_ Count Komori flaps his wings quickly, causing Bomberman to slowly slide away from him. Bombs are not affected by this ability. _**2.**_ Count Komori transforms into four Komori enemy characters. Three of the Komori are fake duplicates, which will disappear when blasted. The fourth is the real Count Komori, indicated by his angry expression. When blasted, any remaining fake Komori will disappear, and the boss will revert to his large form. _**3.**_ Count Komori holds one or both wings in front of himself, then swings it, issuing a beam attack. If only one wing is used, three bat-shaped beams are emitted on that side of his body in a spread shot - one moving straight down and the other two moving in straight angles approaching 45 degrees. If both wings are used, six beams are fired. Only the very center of a beam is dangerous, allowing Bomberman to dodge between them.
