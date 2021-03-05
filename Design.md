@@ -64,6 +64,8 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Louie Yellow](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louieyellow.png)  |  Louie (Yellow) | Can kick soft blocks to move them. |
 | ![Louie Purple](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiebrown.png)  |  Louie (Purple) | Can jump over blocks. |
 
+
+
 # Analysis of each level
 ## Jammin' jungle
 | Stage 1 | Items | Enemies |
@@ -72,12 +74,26 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 
 | Stage 2 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-2](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 
+| Stage 3 | Items | Enemies |
+|:-----------:|:-------------:|:-------------:|
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 
-### Stage 2
-### Stage 3
+| Final Boss | Enemies |
+|:-----------:|:-------------:|
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+
 ## Vexin' Volcano
+| Stage 1 | Items | Enemies |
+|:-----------:|:-------------:|:-------------:|
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| Stage 1 | Items | Enemies |
+|:-----------:|:-------------:|:-------------:|
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| Stage 1 | Items | Enemies |
+|:-----------:|:-------------:|:-------------:|
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 ## Slammin' Sea
 ## Crankin' Castle
 ## Thrashin' Tundra
@@ -90,6 +106,8 @@ The multiple codes for the following levels represent the respective sections of
 * **6803, 0513, 9723, 3353, 5653** - Level 4
 * **8114, 2814, 1134, 5654, 7954** - Level 5
 * **0515** - Final Level
+
+
 
 # Gameplay and mechanics
 ## Items
