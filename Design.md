@@ -75,6 +75,21 @@ The multiple codes for the following levels represent the respective sections of
 * **0515** - Final Level
 
 # Gameplay and mechanics
+| Character |      Name     |  Information |
+|:-----------:|:-------------:|:-------------:|
+| ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)  | Bomb | Increases the number of bombs you can lay at any one time by one. |
+| ![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png)  | Flame | Increases the range of the bomb blasts by one. |
+| ![Kick](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/kick.png)  | Kick | Allows you to kick bombs by walking into them. |
+| ![Tribomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/tribomb.png)  | Tribomb | Allows you to lay all your bombs at once in a single line. |
+| ![Skate](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/skate.png)  | Skate | Allows you to move faster. |
+| ![Clock](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/clock.png)  | Clock | Stops enemies moving for the seconds. |
+| ![Detonator](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/detonator.png)  | Detonator | Bombs don't explode until you press the A button. |
+| ![Vest](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/vest.png)  | Vest | Protects you from your own bomb blasts. |
+| ![Bomberman](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomberman.png)  | Bomberman | Gives you an extra life. |
+| ![Heart](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/heart.png)  | Heart | Heals your health by one. |
+| ![Brick](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/brick.png)  | Brick| Allows you to walk through brick walls. |
+| ![Bomb Walkthrough](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bombwalkthrough.png)  | Bomb Walkthrough | Allows you to walk through bombs. |
+| ![Sandal](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/sandal.png)  | Sandal| Slows your speed down. |
 # Controls
 ![Megadrive controller](https://github.com/Zeta115/Comodines/blob/main/Images/wiki/controls.png)
 
