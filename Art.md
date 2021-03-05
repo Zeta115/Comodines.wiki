@@ -58,19 +58,19 @@ Stages are based in a history where the world is destroyed in 5 parts (also know
 
 ## Jammin Jungle
 
-Jamming Jungle, represents a jungle where the machines have taken over and there are animals running everywhere, the map is drawn with leaves marking the boundaries of the map, the leaves are dark green, that indicates that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet ground, indicating that there is moisture on the map. some parts of the map are divided into two parts separated by a river, which are connected by a river.
+Jamming Jungle, represents a jungle where the machines have taken over and there are animals running everywhere, the map is drawn with leaves marking the boundaries of the map, the leaves are dark green, that indicates that it is a dense jungle, and the ground is drawn with a dark brown, indicating that you are stepping on wet ground, indicating that there is moisture on the map. Some parts of the map are divided into two parts separated by a river, which are connected with a bridge.
 
 ![](https://i.pinimg.com/564x/f1/3a/3f/f13a3fe9a19cbd81a6c100167f1887d1.jpg)
 
 ## Vexin Volcano
 
-This map represents represents a mine that is inside a volcano, where there are train tracks and wagons to move around. The map's main colors are orange and brown, the dark orange is used for the rocks, which limit the walls and surfaces that you can not pass through, and the light orange, are the destructible elements of the map, which in this case are the boxes. Then, the ground is painted in a dark brown color, darker than in the jungle, where this gives us to indicate that we are stepping on rocks, and not mud. To indicate that you are inside a volcano, some rocks, on the map, have red color on them, representing lava, and at the same time, there are mini volcanoes inside the map.
+This map represents represents a mine that is inside a volcano, where there are train tracks and wagons to move around. The map's main colors are orange and brown, the dark orange is used for the rocks, which limit the walls and surfaces that you cannot pass through, and the light orange, are the destructible elements of the map, which in this case are the boxes. Then, the ground is painted in a dark brown color, darker than in the jungle, where this gives us to indicate that we are stepping on rocks, and not mud. To indicate that you are inside a volcano, some rocks, on the map, have red color on them, representing lava, and at the same time, there are mini volcanoes inside the map.
 
 ![](https://i.pinimg.com/originals/a0/db/d2/a0dbd2f78b513242aec06ae0ec373c44.png)
 
 ## Slammin Sea
 
-This map represents a polluted ocean, this can be known thanks to the fact that the destructible objects are cans, implying the pollution of the ocean. The map is limited by marine rocks painted dark blue, and the ground, white with blue marks, the white color represents the sand of the bottom of the sea, which is white by the sun's rays that hit the waves, and its blue stripes represent the waves of the sea above. The map is decorated with green shells and rocks, and red corals on the rocks. The green on the shells and rocks represents the life of the ocean, which is algae that have painted the shells a greenish color, implying that it is a living ocean.
+This map represents a polluted ocean, this can be known thanks to the fact that the destructible objects are cans, implying the pollution of the ocean. The map is limited by marine rocks painted dark blue, and the ground, white with blue marks, the white color represents the sand off the bottom of the sea, which is white by the sun's rays that hit the waves, and its blue stripes represent the waves of the sea above. The map is decorated with green shells and rocks, and red corals on the rocks. The green on the shells and rocks represents the life of the ocean, which is algae that have painted the shells a greenish color, implying that it is a living ocean.
 
 ![](https://i.pinimg.com/564x/4e/b7/6a/4eb76a2ad4d5744e8a36e1c7b0c7b929.jpg)
 
@@ -90,7 +90,7 @@ The interior is decorated with woodwork showing the way, and the map is delimite
 
 ## Tharshin Tundra
 
-This map represents an arctic. It is decorated with piles of snow and an ocean that delimits the map, the walls are white, representing piles of snow with Christmas trees on them, and the sea, painted in a blue color with white lines, representing conjellated waves, to indicate even more that we are in an icy landscape, there are penguins drawn on the sides above the piles of ice, animals that can only be seen in the arctic. Then, the ground is gray, implying that we are walking on ice roads with holes in it with stalactites. The map has snow blocks, holes in the ground and snowmen, where the blocks are not destructible elements and the snowmen are.
+This map represents an arctic. It is decorated with piles of snow and an ocean that delimits the map, the walls are white, representing piles of snow with Christmas trees on them, and the sea, painted in a blue color with white lines, representing frozen waves, to indicate even more that we are in an icy landscape, there are penguins drawn on the sides above the piles of ice, animals that can only be seen in the arctic. Then, the ground is gray, implying that we are walking on ice roads with holes in it with stalactites. The map has snow blocks, holes in the ground and snowmen, where the blocks are not destructible elements and the snowmen are.
 
 ![](https://i.pinimg.com/564x/5f/b2/79/5fb2795fdba999b151256bf44f09c829.jpg)
 
