@@ -19,26 +19,61 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Bomberman green](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermangreen.png)  |  Bomberman (green) | This character can only be played in multiplayer mode. |
 | ![Bomberman red](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermanred.png)  |  Bomberman (red) | This character can only be played in multiplayer mode. |
 
-### Enemies
+### Level enemies
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | (Unknown) Bunny | This enemy does not attack and they appear in the first area of the game (Jammin Jungle). Killing him will give the player 100 points. |
+| ![Bunny enemy](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bunny.png)  | Bunny Enemy | ¿? |
+| ![Bo bo](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bo-bo.png)  | Bo-bo | ¿? |
+| ![Bird](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird.png)  | Bird Enemy | ¿? |
+| ![Bird2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird2.png)  | Bird Enemy 2 | ¿? |
+| ![Enemy 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Enemy 1 | ¿? |
+| ![Enemy 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy2.png)  | Enemy 2 | ¿? |
+| ![Enemy 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy3.png)  | Enemy 3 | ¿? |
+| ![Ghost](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/ghost.png)  | Ghost | ¿? |
+| ![Krab](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/krab.png)  | Krab | ¿? |
+| ![Squid](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/squid.png)  | Squid | ¿? |
+| ![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png)  | Snail | ¿? |
+| ![Moonfish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/moonfish.png)  | Moonfish | ¿? |
+| ![Drake](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/drake.png)  | Drake | ¿? |
 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | (Unknown) Robot 1 | This enemy does not attack and they appear in the same area with the **Bunny**. Killing him will give the player 400 points. |
+| ![Robot 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot2.png)  | (Unknown) Robot 2 | Killing him will give the player 400 points. |
+| ![Robot 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot3.png)  | (Unknown) Robot 3 | Killing him will give the player 400 points. |
+| ![Robot 4](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot4.png)  | (Unknown) Robot 4 | Killing him will give the player 400 points. |
+| ![Robot 5](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot5.png)  | (Unknown) Robot 5 | Killing him will give the player 400 points. |
+| ![Robot 6](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot6.png)  | (Unknown) Robot 6 | Killing him will give the player 400 points. |
+| ![Robot 7](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot7.png)  | (Unknown) Robot 7 | Killing him will give the player 400 points. |
+| ![Robot 8](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot8.png)  | (Unknown) Robot 8 | Killing him will give the player 400 points. |
+| ![Robot 9](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot9.png)  | (Unknown) Robot 9 | Killing him will give the player 400 points. |
+| ![Big robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bigrobot.png)  | (Unknown) Big Robot | Killing him will give the player 400 points. |
+
+
+### Bosses
+| Character |      Name     |  Information |
+|:-----------:|:-------------:|:-------------:|
 | ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png)  |  Saru | He controls Bananacher and only takes four hits to defeat. |
 | ![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png)  |  Bananacher | This Enemy is the boss from the first area (Jammin Jungle) and its controlled by Saru. Bananacher itself takes eight hits to destroy. |
-|![Count Komori](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/countkomori.png)|    Count Komori | This Enemy is the boss from the fourth area (Crankin Castle). Count Komori moves by flying in straight lines. When he begins to move or stops moving, he will pause to raise from or lower to the ground. While flying, he cannot be hit by explosions, and he will not harm Bomberman. Once he lands, he may trigger one of three abilities.|
 | ![Dragoon](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/dragoon.png)  |  Dragoon/Doragoon (Buggler) | :warning: Final boss :warning: |
 
 ### Other (mounts)
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Louie Blue](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louieblue.png)  |  Louie (Blue) | Can kick bombs over blocks. |
-| ![Louie Pink](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiepink.png)  |  Louie (Pink) | Can jump over blocks. |
+| ![Louie Pink](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiepink.png)  |  Louie (Pink) | Has the ability to dance. |
 | ![Louie Green](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiegreen.png)  |  Louie (Green) | Can run really fast. |
 | ![Louie Yellow](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louieyellow.png)  |  Louie (Yellow) | Can kick soft blocks to move them. |
-| ![Louie Brown](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiebrown.png)  |  Louie (Brown) | Can create a line of bombs depending on how many the player has. |
+| ![Louie Purple](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiebrown.png)  |  Louie (Purple) | Can jump over blocks. |
 
 # Analysis of each level
+The multiple codes for the following levels represent the respective sections of that level.
+
+* **2200, 6800, 5120, 7420** - Level 1
+* **4501, 8111, 7421, 1051, 3351** - Level 2
+* **4502, 8112, 7422, 1052, 3352** - Level 3
+* **6803, 0513, 9723, 3353, 5653** - Level 4
+* **8114, 2814, 1134, 5654, 7954** - Level 5
+* **0515** - Final Level
+
 # Gameplay and mechanics
 # Controls
 ![Megadrive controller](https://github.com/Zeta115/Comodines/blob/main/Images/wiki/controls.png)
