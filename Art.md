@@ -51,7 +51,13 @@ The castle can be separated into 2 parts, the exterior and interior of the castl
 
 The interior is decorated with woodwork showing the way, and the map is delimited by giant barrels with bats on top. The bats indicate that the castle is owned by a vampire. Like the exterior, the interior is decorated with boxes and rocks, which perform the same function as the exterior. 
 
+#### Castle garden
+
 ![](https://i.pinimg.com/564x/a0/db/d2/a0dbd2f78b513242aec06ae0ec373c44.jpg)
+
+#### inside Castle
+
+![](https://i.pinimg.com/originals/a9/5f/2a/a95f2a302a5261351a2d7a1078560a23.png)
 
 ## Tharshin Tundra
 
