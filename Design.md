@@ -74,7 +74,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 
 | Stage 2 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-2](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-2](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br />![Kick](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/kick.png) Kick x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x3<br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2<br />![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png) Snail x2 |
 
 | Stage 3 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
