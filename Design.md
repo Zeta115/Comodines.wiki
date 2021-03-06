@@ -70,7 +70,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 ## Jammin' jungle
 | Stage 1 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br /><br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 
 | Stage 2 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
@@ -78,11 +78,11 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 
 | Stage 3 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-3](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-3.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-3](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-3.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br /><br />![Vest](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/vest.png) Vest x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br /><br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2 |
 
 | Final Boss | Enemies |
 |:-----------:|:-------------:|
-| ![Stage 1-boss](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-boss.png) | ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png) Saru <br />![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png) Bananacher|
+| ![Stage 1-boss](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-boss.png) | ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png) <br />Saru <br /><br /><br />![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png) <br />Bananacher |
 
 ## Vexin' Volcano
 | Stage 1 | Items | Enemies |
@@ -93,7 +93,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 | Stage 1 | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br /><br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
 ## Slammin' Sea
 ## Crankin' Castle
 ## Thrashin' Tundra
