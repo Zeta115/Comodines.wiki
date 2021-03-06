@@ -8,5 +8,4 @@ Here's all the music used in Mega Bomberman
 |[Level Select](https://github.com/Zeta115/Comodines/blob/main/Musica/04_-_Area_Select.ogg)| At the World Select Screen |![Level Select](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Level%20Select(4).PNG)
 |[Stage Select](https://github.com/Zeta115/Comodines/blob/main/Musica/05_-_Stage_Select.ogg)|At the Level Selection Screen|![Stage Select](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Stage%20Select%20(5).PNG)|
 |[Area 1 - Jammin' Jungle](https://github.com/Zeta115/Comodines/blob/main/Musica/06%20-%20Area%201%20-%20Jammin'%20Jungle.ogg)|At the all Area 1|![Area 1 - Jammin' Jungle](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Stage%201(6).PNG)|
-# Audio
-# Effects
+# Audio Effects
