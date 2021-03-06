@@ -19,33 +19,33 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Bomberman green](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermangreen.png)  |  Bomberman (green) | This character can only be played in multiplayer mode. |
 | ![Bomberman red](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bombermanred.png)  |  Bomberman (red) | This character can only be played in multiplayer mode. |
 
-### Level enemies
+### Enemies
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
-| ![Pokapoka](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | Pokapoka | Pokapoka moves at a normal pace, randomly turning at intersections. When it comes within two tile spaces of the player, and the player is directly to its left or right, Pokapoka will stop, face the player, and punch the air with boxing gloves until the player moves out range. It will harm Bomberman on collision. Killing him will give the player 100 points. |
+| ![Pokapoka](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | Pokapoka | Pokapoka moves at a normal pace, randomly turning at intersections. When it comes within two tile spaces of the player, and the player is directly to its left or right, Pokapoka will stop, face the player, and punch the air with boxing gloves until the player moves out range. It will harm Bomberman on collision. |
 | ![Bunny enemy](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bunny.png)  | Bunny Enemy | ¿? |
 | ![Bo bo](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bo-bo.png)  | Bo-bo | ¿? |
 | ![Bird](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird.png)  | Bird Enemy | ¿? |
 | ![Bird2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird2.png)  | Bird Enemy 2 | ¿? |
-| ![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Mouse | ¿? |
+| ![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Mouse | It moves erratically at a fast pace and will harm Bomberman on contact. It takes one hit to destroy. |
 | ![Enemy 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy2.png)  | Enemy 2 | ¿? |
 | ![Enemy 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy3.png)  | Enemy 3 | ¿? |
 | ![Ghost](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/ghost.png)  | Ghost | ¿? |
 | ![Krab](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/krab.png)  | Krab | ¿? |
 | ![Squid](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/squid.png)  | Squid | ¿? |
-| ![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png)  | Snail | ¿? |
+| ![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png)  | Snail | It moves very slowly and aimlessly, but will harm Bomberman on contact. It takes one hit to destroy. |
 | ![Moonfish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/moonfish.png)  | Moonfish | ¿? |
 | ![Drake](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/drake.png)  | Drake | ¿? |
-| ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Core Mecha Walker | Core Mecha Walker moves slowly, occasionally turning at intersections. Its sole duty is to carry and protect a Core Mechanism. The enemy will damage Bomberman upon contact. After the Core Mecha Walker is destroyed, if Bomberman is underneath the Core Mechanism when it falls, it will damage him. Killing him will give the player 400 points. |
-| ![Robot 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot2.png)  | (Unknown) Robot 2 | Killing him will give the player 400 points. |
-| ![Robot 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot3.png)  | (Unknown) Robot 3 | Killing him will give the player 400 points. |
-| ![Robot 4](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot4.png)  | (Unknown) Robot 4 | Killing him will give the player 400 points. |
-| ![Robot 5](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot5.png)  | (Unknown) Robot 5 | Killing him will give the player 400 points. |
-| ![Robot 6](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot6.png)  | (Unknown) Robot 6 | Killing him will give the player 400 points. |
-| ![Robot 7](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot7.png)  | (Unknown) Robot 7 | Killing him will give the player 400 points. |
-| ![Robot 8](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot8.png)  | (Unknown) Robot 8 | Killing him will give the player 400 points. |
-| ![Robot 9](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot9.png)  | (Unknown) Robot 9 | Killing him will give the player 400 points. |
-| ![Big robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bigrobot.png)  | (Unknown) Big Robot | Killing him will give the player 400 points. |
+| ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Core Mecha Walker | Core Mecha Walker moves slowly, occasionally turning at intersections. Its sole duty is to carry and protect a Core Mechanism. The enemy will damage Bomberman upon contact. After the Core Mecha Walker is destroyed, if Bomberman is underneath the Core Mechanism when it falls, it will damage him. |
+| ![Robot 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot2.png)  | (Unknown) Robot 2 | ¿? |
+| ![Robot 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot3.png)  | (Unknown) Robot 3 | ¿? |
+| ![Robot 4](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot4.png)  | (Unknown) Robot 4 | ¿? |
+| ![Robot 5](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot5.png)  | (Unknown) Robot 5 | ¿? |
+| ![Robot 6](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot6.png)  | (Unknown) Robot 6 | ¿? |
+| ![Robot 7](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot7.png)  | (Unknown) Robot 7 | ¿? |
+| ![Robot 8](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot8.png)  | (Unknown) Robot 8 | ¿? |
+| ![Robot 9](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot9.png)  | (Unknown) Robot 9 | ¿? |
+| ![Big robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bigrobot.png)  | (Unknown) Big Robot | ¿? |
 
 
 ### Bosses
