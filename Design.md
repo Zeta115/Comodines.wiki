@@ -23,31 +23,38 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Pokapoka](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png)  | Pokapoka | Pokapoka moves at a normal pace, randomly turning at intersections. When it comes within two tile spaces of the player, and the player is directly to its left or right, Pokapoka will stop, face the player, and punch the air with boxing gloves until the player moves out range. It will harm Bomberman on collision. |
-| ![Bunny enemy](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bunny.png)  | Bunny Enemy | ¿? |
+| ![Skater](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bunny.png)  | Skater | When defeated, it will turn red, get on its knees and cry. |
 | ![Bo bo](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bo-bo.png)  | Bo-bo | It is a rolling, burning wheel with two faces, one on either side. Bobo moves quickly, randomly turning at intersections, and hurting players on contact. Other than its speed, there is nothing special about it. It appears in hot places. |
 | ![Bird](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird.png)  | Bird | It moves aimlessly, usually only changing directions when it hits an obstacle. It takes one hit to destroy. |
-| ![Bird2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird2.png)  | Bird Enemy 2 | ¿? |
+| ![Owl Eye](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bird2.png)  | Owl Eye | They have very big eyes and can be easily defeated. |
 | ![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png)  | Mouse | It moves erratically at a fast pace and will harm Bomberman on contact. It takes one hit to destroy. |
-| ![Enemy 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy2.png)  | Enemy 2 | ¿? |
-| ![Enemy 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy3.png)  | Enemy 3 | ¿? |
+| ![Blue](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy2.png)  | Blue | When the player defeats one, it will divide itself into four little blues, which move faster. |
+| ![Bandit](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy3.png)  | Bandit | They will jump to dodge a bomb blast; howewer, while they are looking at the player, Bomberman can defeat it before it starts moving again. |
 | ![Fireball](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/fireball.png)  | Fireball| It seems to have an affinity for fire, and will run straight toward any bomb that lines up with it horizontally or vertically, disregarding obstacles in the way. Otherwise, it moves aimlessly at a normal pace. It takes one hit to destroy, and seems to be happy when this happens, regardless of whether it was hit by an explosion or a Trolley. |
+| ![Blob](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/blob.png)  | Blob | It will stop and cry, making it an easy target. When defeated, it will turn red and cry. |
+| ![Bat](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bat.png)  | Bat |  It has ab the ability to fly and pass through Soft Block. Only featured in Cura Cura Castle. |
 | ![Rock'n](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/rockn.png)  | Rock'n | Rockun appears disguised as a Soft Block (which are boulders in Rockun's area). When Bomberman approaches, or if it is hit by a bomb blast, it will make itself visible and move about slowly and randomly. Unlike its counterpart, Trent, it will eventually stop moving and go back into its Soft Block form. It takes one bomb blast to destroy (while active), and is harmful to touch. In Bomberman '94, it is not disguised when it is dormant, and it is always susceptible to attacks. |
-| ![Ghost](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/ghost.png)  | Ghost | ¿? |
+| ![Ghost](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/ghost.png)  | Ghost | Is an enemy that inhabits Cura Cura Castle. A ghost is able fly and make invincible himself for a moment. Because of their ability of flight, they can pass Soft Blocks easily. |
 | ![Crab](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/krab.png)  | Crab | It does not have any special powers, though it requires two hits to defeat. |
+| ![Starfish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/starfish.png)  | Starfish | They do not have any special attacks. |
+| ![Clownfish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/clownfish.png)  | Clownfish | This enemy is able to pass Soft Blocks and takes one hit to be defeated.
 | ![Kuragedaru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/squid.png)  | Kuragedaru | Kuragedaru is an enemy that appears in some Bomberman games. It is an electric jellyfish that lives underwater. Kuragedaru moves at a normal pace, turning randomly at intersections. It tends to stay close to its starting position on the map, but if a player comes too close, it will pursue. Periodically, it will pause and produces an electric shock attack, which affect the 8 tilespaces surrounding the monster. Players hit by either the attack or the monster will take damage. |
 | ![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png)  | Snail | It moves very slowly and aimlessly, but will harm Bomberman on contact. It takes one hit to destroy. |
 | ![Fish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/moonfish.png)  | Fish | They can pass through Soft Blocks and take two hits to be defeated. |
-| ![Drake](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/drake.png)  | Drake | ¿? |
+| ![Demon](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/drake.png)  | Demon | While flying with its bat-like wings, the player cannot harm it. It takes two hits to be defeated. |
 | ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Core Mecha Walker | Core Mecha Walker moves slowly, occasionally turning at intersections. Its sole duty is to carry and protect a Core Mechanism. The enemy will damage Bomberman upon contact. After the Core Mecha Walker is destroyed, if Bomberman is underneath the Core Mechanism when it falls, it will damage him. |
 | ![Furama](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot2.png)  | Furama | It is a robot equipped with a flamethrower. It moves aimlessly, sometimes stopping to issue fire in whichever direction it happens to be facing, which passes through all obstacles. Both it and the fire will harm Bomberman on contact, and the fire will detonate any bombs in its path. Some carry a Core Mechanism. |
+| ![Fire Turret](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/fireturret.gif)  | Fire Turret | They are dangerous foes. They will stop and spit fire while spinning, which can destroy bombs. The player should be careful to not catch fire. It takes two hits to defeat and sometimes protect a Core Mechanism. |
 | ![Robot Fish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot3.png)  | Robot Fish | They can blow the player up. Some guard a Core Mechanism. |
 | ![Submarine](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot4.png)  | Submarine | They can be hidden underground but they will apear on screen. They can be seen still. They need two hits to defeat. |
-| ![Robot 5](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot5.png)  | (Unknown) Robot 5 | ¿? |
-| ![Robot 6](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot6.png)  | (Unknown) Robot 6 | ¿? |
-| ![Robot 7](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot7.png)  | (Unknown) Robot 7 | ¿? |
-| ![Robot 8](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot8.png)  | (Unknown) Robot 8 | ¿? |
-| ![Robot 9](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot9.png)  | (Unknown) Robot 9 | ¿? |
-| ![Big robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bigrobot.png)  | (Unknown) Big Robot | ¿? |
+| ![Wheel Robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot5.png)  | Wheel Robot | While it is moving, it will stop and face its new direction. |
+| ![Hop Robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot6.png)  | Hop Robot | They always jump and sometimes protect a Core Mechanism. Two hits are needed to destroy them. |
+| ![Helibot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/helibot.png)  | Helibot | They are able to fly over Soft Blocks. They need two hits to destroy. |
+| ![Droid](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot7.png)  | Droid | They serve the game's main antagonist Buglear and are the weakest of enemies. They move aimlessly. |
+| ![Bird Robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot8.png)  | (Red)<br /> Bird Robot | The red model guards the Final Area. They have one hit point. Unlike the blue model, they are able to launch rockets and with that they destroy bombs. It spews flames which the player has to evade. |
+| ![Bird Robot](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/birdrobot.png)  | (Blue)<br /> Bird Robot | The blue variant is found in Thrashin' Tundra. They follow Bomberman. Two hits are needed to destroy it. |
+| ![Hover](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot9.png)  | Hover | They have the power of Soft Block Pass. They are similar to Core Mecha Walkers of this game. |
+| ![Crusher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bigrobot.png)  | Crusher | It can crush Soft Blocks in its way and requires three hits to be defeated. |
 
 
 ### Bosses
