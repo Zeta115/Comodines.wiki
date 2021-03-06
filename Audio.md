@@ -18,6 +18,26 @@ All the audio effects of Mega Bomberman, separated by categories.
 
 The folder with all the sound effects-> [Sound Effects](https://github.com/Zeta115/Comodines/tree/main/Sound%20Effects)
 ### Main Menu
-- [Up and Down](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(1).wav)
-- [Select Mode](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(2).wav)
-### Bomberman
+- [Mega_Bomberman(1)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(1).wav): Up and down in the main menu 
+- [Mega_Bomberman(2)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(2).wav): Select GameMode
+- [Mega_Bomberman(3)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(3).wav):
+- [Mega_Bomberman(4)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(4).wav):
+- [Mega_Bomberman(5)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(5).wav):
+- [Mega_Bomberman(6)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(6).wav):
+- [Mega_Bomberman(7)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(7).wav):
+- [Mega_Bomberman(8)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(8).wav):
+- [Mega_Bomberman(9)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(9).wav):
+- [Mega_Bomberman(10)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(10).wav):
+- [Mega_Bomberman(11)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(11).wav):
+- [Mega_Bomberman(12)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(12).wav):
+- [Mega_Bomberman(13)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(13).wav):
+- [Mega_Bomberman(14)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(14).wav):
+- [Mega_Bomberman(15)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(15).wav):
+- [Mega_Bomberman(16)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(16).wav):
+- [Mega_Bomberman(17)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(17).wav):
+- [Mega_Bomberman(18)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(18).wav):
+- [Mega_Bomberman(19)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(19).wav):
+- [Mega_Bomberman(20)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(20).wav):
+- [Mega_Bomberman(21)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(21).wav):
+- [Mega_Bomberman(22)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(22).wav):
+- [Mega_Bomberman(23)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(23).wav):
