@@ -36,7 +36,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png)  | Snail | ¿? |
 | ![Moonfish](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/moonfish.png)  | Moonfish | ¿? |
 | ![Drake](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/drake.png)  | Drake | ¿? |
-| ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Core Mecha Walker | Core Mecha Walker moves slowly, occasionally turning at intersections. Its sole duty is to carry and protect a Core Mechanism. The enemy will damage Bomberman upon contact. After the Core Mecha Walker is destroyed, if Bomberman is underneath the Core Mechanism when it falls, it will damage him. Killing him will give the player 400 points. |
+| ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png)  | Core Mecha Walker | Core Mecha Walker moves slowly, occasionally turning at intersections. Its sole duty is to carry and protect a Core Mechanism. The enemy will damage Bomberman upon contact. After the Core Mecha Walker is destroyed, if Bomberman is underneath the Core Mechanism when it falls, it will damage him. Killing him will give the player 400 points. |
 | ![Robot 2](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot2.png)  | (Unknown) Robot 2 | Killing him will give the player 400 points. |
 | ![Robot 3](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot3.png)  | (Unknown) Robot 3 | Killing him will give the player 400 points. |
 | ![Robot 4](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot4.png)  | (Unknown) Robot 4 | Killing him will give the player 400 points. |
@@ -71,28 +71,33 @@ The game has five levels or areas in total. An analysis of each one can be found
 
 Our group is only going to create the first area of ​​the game with his respectives items and enemies.
 ## Jammin' jungle
+Jammin' Jungle, also known as Mori Mori Forest, is the first area of Bomberman '94. It is a lush forest that controls the air quality of Planet Bomber. The bosses of this area are Saru and Bananacher.<br />
+### Stage 1
 It depends of everyone skills level, but as the first level of all it might be the easiest. There are only 2 enemies that doesnt attack our character, but if they make collision with him, he will lose one of this lifes. Like the enemies, we only found 2 items. We can get or not an egg of a Louie, but its random.
-| Stage 1 | Items | Enemies |
+| Map | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br /><br />![Egg](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/egg.png) Egg x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br /><br />![Bunny](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Rabbit x2 |
+| ![Stage 1-1](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-1(b).png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br /><br />![Egg](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/egg.png) Egg x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) CMW x2<br /><br />![Pokapoka ](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/conejo.png) Pokapoka x2 |
 
-<br />It depends of everyone skills level, but as the first level of all it might be the easiest. There are only 2 enemies that doesnt attack our character, but if they make collision with him, he will lose one of this lifes. Like the enemies, we only found 2 items.
-| Stage 2 | Items | Enemies |
+### Stage 2
+There is a bridge in this level. They span three tile spaces and may run horizontally or vertically, separating two distinct sections of the map. Bridges are essentially safe zones in that monsters may not enter them, bombs may not be set on them, and explosions will stop short of them. But in Bomberman '94 (Mega Bomberman), monsters can cross the bridges.
+| Map | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-2](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br />![Kick](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/kick.png) Kick x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x3<br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2<br />![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png) Snail x2 |
+| ![Stage 1-2](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-2(b).png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br />![Kick](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/kick.png) Kick x1 | ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) CMW x3<br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2<br />![Snail](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/snail.png) Snail x2 |
 
-<br />It depends of everyone skills level, but as the first level of all it might be the easiest. There are only 2 enemies that doesnt attack our character, but if they make collision with him, he will lose one of this lifes. Like the enemies, we only found 2 items.
-| Stage 3 | Items | Enemies |
+### Stage 3
+It depends of everyone skills level, but as the first level of all it might be the easiest. There are only 2 enemies that doesnt attack our character, but if they make collision with him, he will lose one of this lifes. Like the enemies, we only found 2 items.
+| Map | Items | Enemies |
 |:-----------:|:-------------:|:-------------:|
-| ![Stage 1-3](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-3.png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br /><br />![Vest](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/vest.png) Vest x1<br /><br />![Egg](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/egg.png) Egg x1 | ![Robot 1](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) Robot 1 x2<br /><br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2 |
+| ![Stage 1-3](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-3(b).png)![Stage 1-3](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-3(2b).png) | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)Bomb x2<br /><br />![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png) Flame x2<br /><br />![Vest](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/vest.png) Vest x1<br /><br />![Egg](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/egg.png) Egg x1 | ![CMW](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/robot1.png) CMW x2<br /><br />![Mouse](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/enemy1.png) Mouse x2 |
 
-<br />Bananacher moves around the room continuously, trying to hurt Bomberman by touching him. Saru moves away from the action, evading Bomberman if he comes within two tile spaces of him, and stopping in intersections of the grid. While sitting still, he operates the controls to Bananacher. If Bomberman is faster than Saru and collides with him, Saru will harm Bomberman on contact.
+### Boss Fight
+Bananacher moves around the room continuously, trying to hurt Bomberman by touching him. Saru moves away from the action, evading Bomberman if he comes within two tile spaces of him, and stopping in intersections of the grid. While sitting still, he operates the controls to Bananacher. If Bomberman is faster than Saru and collides with him, Saru will harm Bomberman on contact.
 Bananacher itself takes eight hits to destroy, but Saru only takes four hits. If Saru is defeated, then Bananacher will also be destroyed. Because Saru is motionless, he is the easier target. The Bomb Kick is particularly effective - because Saru only avoids Bomberman, not bombs, he will remain motionless while next to a bomb that has been kicked into him.
 
 If Bananacher is defeated first, Saru will continue to sit still and operate the controls, but will only move away from Bomberman if he is within one tile space of him. Its very easy.
-| Final Boss | Enemies |
+| Map | Enemies |
 |:-----------:|:-------------:|
-| ![Stage 1-boss](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-boss.png) | ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png) <br />Saru <br /><br /><br />![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png) <br />Bananacher |
+| ![Stage 1-boss](https://github.com/Zeta115/Comodines/blob/main/Sprites/BombermanSpritesThatWeUse/stages/stage1-boss(b).png) | ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png) <br />Saru <br /><br />![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png) <br />Bananacher |
 
 
 The multiple codes for the first area represent the respective sections of that level.
