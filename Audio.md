@@ -27,7 +27,16 @@ Here's all the music used in Mega Bomberman.
 |[Final Boss (Part 2)](https://github.com/Zeta115/Comodines/blob/main/Musica/19%20-%20Final%20Boss%20(Part%202).ogg)|Second Phase of the boss|![Final Boss (Part 2)](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Final%20Boss%20(Part%202)(19).PNG)|
 |[Final Boss (Part 3 Intro)](https://github.com/Zeta115/Comodines/blob/main/Musica/20%20-%20Final%20Boss%20(Part%203%20Intro).ogg)|Intro of the 3th phase of the final boss|![Final Boss (Part 3 Intro)](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Final%20Boss%20(Part%203%20Intro)(20).PNG)|
 |[Final Boss (Part 3)](https://github.com/Zeta115/Comodines/blob/main/Musica/21%20-%20Final%20Boss%20(Part%203).ogg)|Third Phase of the boss|![Final Boss (Part 3)](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Final%20Boss%20(Part%203)(21).PNG)|
-
+|[Game Clear](https://github.com/Zeta115/Comodines/blob/main/Musica/22-Game-Clear.ogg)|When you finish the game|![Game Clear](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Game-Clear(22).PNG)|
+|[Player Death](https://github.com/Zeta115/Comodines/blob/main/Musica/23-Player-Death.ogg)|When you die|![Player Death](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Player-Death(23).PNG)|
+|[Staff Roll](https://github.com/Zeta115/Comodines/blob/main/Musica/24-Staff-Roll.ogg)|At the credits|![Staff Roll](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Staff-Roll(24).PNG)|
+|[Game Over](https://github.com/Zeta115/Comodines/blob/main/Musica/25-Game-Over.ogg)|When you lose all the lives|![Game Over](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Game-Over(25).PNG)|
+|[Battle Configuration](https://github.com/Zeta115/Comodines/blob/main/Musica/26-Battle-Configuration.ogg)|Configuration of the battle mode|![Battle Configuration](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle-Configuration(26).PNG)|
+|[Battle Start](https://github.com/Zeta115/Comodines/blob/main/Musica/27-Battle-Start.ogg)|When the battle starts|![Battle Start](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle%20Start(27).PNG)|
+|[Battle Theme](https://github.com/Zeta115/Comodines/blob/main/Musica/28-Battle-Theme.ogg)|The battle mode theme|![Battle theme](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle-Therme(28).PNG)|
+|[Battle Win](https://github.com/Zeta115/Comodines/blob/main/Musica/29-Battle-Win.ogg)|When you win a battle|![Battle Win](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle-Win(29).PNG)|
+|[Battle Draw](https://github.com/Zeta115/Comodines/blob/main/Musica/30-Battle-Draw.ogg)| When you draw the battle mode|![battle Draw](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle-Draw(30).PNG)|
+|[Battle Victory](https://github.com/Zeta115/Comodines/blob/main/Musica/31-Battle-Victory.ogg)| When you win the battle mode|![Battle Victory](https://github.com/Zeta115/Comodines/blob/main/Images%20Audio/Battle-Victory(31).PNG)|
 # Audio Effects
 All the audio effects of Mega Bomberman, separated by categories.
 
