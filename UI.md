@@ -25,7 +25,7 @@ When you enter the world, it shows you a map with all the stages that the world 
 ![Area Selection](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Area%20Selection.PNG)
 ## In-Game
 
-When you enter to a area, there is a message that shows you the area and the world you are, and a "start" message that indicates you the game have started and you can start to play.
+When you enter to an area, there is a message that shows you the area and the world you are, and a "start" message that indicates you the game have started and you can start to play.
 
 ![Starting Stage](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Starting%20Stage.PNG)
 
