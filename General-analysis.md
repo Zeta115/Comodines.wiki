@@ -19,3 +19,10 @@ As for his tecnical profile we find that the game has all the texts in english a
 The maximum amount of offline players at simoultaneously is 4, the game has no online mode.
 
 ![](https://as01.epimg.net/meristation/imagenes/2017/06/17/game_cover/1497654000.jpg)
+
+
+FPS wise the Mega drive would play Mega Bomberman at a stable 60 fps.
+
+About the resolution it gets more complicated since it was diferent depending of the region, North America would play it at 320x224px and in other zones you cuold play it at 320x240px.
+
+The Mega drive probided a 512 color palette.
