@@ -9,7 +9,7 @@
 
 - [General analysis](https://github.com/Zeta115/Comodines/wiki/General-analysis#welcome-to-the-general-analysis-of-mega-bomberman)
 
-- [Art](https://github.com/Zeta115/Comodines/wiki/Art#conceptual-art)
+- [Art](https://github.com/Zeta115/Comodines/wiki/Art)
 
 - [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 
