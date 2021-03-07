@@ -1,3 +1,9 @@
+* [Game Workflow](https://github.com/Zeta115/Comodines/wiki/UI#game-workflow)
+> - [Start](https://github.com/Zeta115/Comodines/wiki/UI/start)
+> - [In-Game]()
+> - [End Game]()
+* [UI Sprite]()
+
 # Game Workflow
 [Here](https://github.com/Zeta115/Comodines/tree/main/UI%20Images) you can find all the UI images
 ## Start
@@ -16,6 +22,7 @@ When you press normal mode (the story mode) you will go to the world seleccion, 
 
 When you enter the world, it shows you a map with all the stages that the world have, and all the fragments you have to collect.
 ![Area Selection](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Area%20Selection.PNG)
+## In-Game
 
 When you enter to a area, there is a message that shows you the area and the world you are, and a "start" message that indicates you the game have started and you can start to play.
 
@@ -23,10 +30,14 @@ When you enter to a area, there is a message that shows you the area and the wor
 
 If you lose all the lives the game ends and you have to start again, before that there is a sceen that shows you the puntuation you have scored and two message, one if you want to continue, that will bring you back to the world selection an the other one will bring you back to the into of the game.
 ![Game Over Screen](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Game%20Over%20Screen.PNG)
-
+## End game
 When you finish the game the credits will appear, and show you all the programers and designers that made the game. With a stars background and bomberman driving a spaceship.
 
 ![Credits](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Credits.PNG)
 When the credits ends, the end screen will appear and show a message with "the End" after that the intro of the game will appear again.
 ![The end](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/The%20end.PNG)
+
+# Ui Sprite
+| Sprite | Image |
+|:-----------:|:-------------:|
 
