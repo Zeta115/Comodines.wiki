@@ -3,7 +3,7 @@
 > - [In-Game](https://github.com/Zeta115/Comodines/wiki/UI#in-game)
 > - [End Game](https://github.com/Zeta115/Comodines/wiki/UI#end-game)
 * [UI Sprite](https://github.com/Zeta115/Comodines/wiki/UI#ui-sprite)
-* [Ui Navegation Map]
+* [Ui Navegation Map](https://github.com/Zeta115/Comodines/wiki/UI#ui-navegation-map)
 
 # Game Workflow
 [Here](https://github.com/Zeta115/Comodines/tree/main/UI%20Images) you can find all the UI images
@@ -54,7 +54,10 @@ When the credits ends, the end screen will appear and show a message with "the E
 |All Stages|![Stages](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Stages.png)|
 
 # Ui Navegation Map
+Here's the [Nevegation map](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Ui%20Navegation%20Map.PNG) of the Mega Bomberman.
 
+
+![Ui Navegation map](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Ui%20Navegation%20Map.PNG)
 
 
 
