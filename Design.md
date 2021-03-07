@@ -117,7 +117,32 @@ The multiple codes for the first area represent the respective sections of that 
 * Final Boss: **7420**
 
 # Gameplay and mechanics
-The goal of the game is to pass all the stages and defeat every boss, to get to Buggler and reassembling the Spirit Pictures and thereby restoring balance to the world.
+## Gameplay
+### Single Player
+The goal of the game is to go through all the stages and defeat every boss, to get to Buggler and reassembling the Spirit Pictures and thereby restoring balance to the world. You play with the famous Bomberman, a man equiped with several bombs. Each level consist of blocks for exploding and some blocks that don't explode. At times you will need the non-exploding blocks as shelter. The blocks that do explode reveal power-ups and eggs. Your character can be upgraded with that power-ups that can change the way you throw bombs, how react, shields bomberman, etc.
+
+The eggs are the unique twist to this version of Bomberman. When you get a egg, it hatches into a kangaroo. There are multiple kangaroo types, each with their own unique ability. You hop on the back of the kangaroo and utilize it's ability. If you happen to walk into an explosion the kangaroo takes the damage and dies and you continue to live.
+### Multiplayer
+In multiplayer you can choose your character. Pick one of 9 such as Miner, Tiny, Fat, Cop, Punk (On cover), Lady, Old man, Robot and the original Bomberman.
+
+After selecting your character get ready for battle as you are placed in 1 of the 4 corners of the arena. Now just blow your way through the blocks and attack some opponents. Watch out for their bombs and remember to dodge your own. There are also many arena's to choose from. Each arena has it's own twist such as trap doors, an igloo to hide in, conveyor belts and more.
+* Standard
+* Sea Floor
+* Conveyor Belt
+* Forest
+* South Pole
+* Europe
+* Ancient Castle
+* Magma
+* Lightning Quick
+* Bush
+
+## Mechanics
+### Difficulty
+The difficulty of each level its diferent to every person skill levels, but to generalize, the has a medium difficult. Our team played and tested the entire game and find that the players has more difficulty in passing the level as the stage goes on. This happens because every level is designed to be more difficult than the other one. Higher the level higher the enemies' resistance, mainly bosses that in every level the behavior of each one changes, the mechanics must be changed and the skills to destroy them must be higher deppending on the boss.
+### Movement
+The game has a cenital view and it fits perfect for this type of game.
+### Hit points, Score, and Lives
 ## Items
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
