@@ -28,5 +28,5 @@ When you finish the game the credits will appear, and show you all the programer
 
 ![Credits](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Credits.PNG)
 When the credits ends, the end screen will appear and show a message with "the End" after that the intro of the game will appear again.
-![The end](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Credits.PNG)
+![The end](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/The%20end.PNG)
 
