@@ -15,7 +15,7 @@ After this screen, it will appear the intro of the game, which will tell you the
 If you press any button you will skip this part and jump to the next screen.
 ![Game Intro](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Intro%20of%20the%20game.PNG)
 
-Now we are at the main menu, where you can choose between the story mode, the battle mode or the password. It shows you the title of the game, the year and the company who made it. If you don't press any button, after a few minutes, the game will show you the intro of the game again.
+Now we are at the main menu, where you can choose between the story mode, the battle mode or the password. It shows you the title of the game, the year and the company who made it. If you don't press any button, after a few minutes, it will appear the intro of the game again.
 ![Main Menu](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Main%20Menu.PNG)
 
 When you press normal mode (the story mode) you will go to the world seleccion, in this screen you can't choose what world do you want to go, it only shows you the world you are going to go and the rest of the worlds you have left.
