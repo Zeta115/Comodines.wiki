@@ -39,6 +39,7 @@ When the credits ends, the end screen will appear and show a message with "the E
 ![The end](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/The%20end.PNG)
 
 # Ui Sprite
+[Here](https://github.com/Zeta115/Comodines/tree/main/UI%20Images/Sprites) you can download all the Ui sprites
 | Sprite | Image |
 |:-----------:|:-------------:|
 |Area Sprites|![Area Sprites](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Area.png)|
