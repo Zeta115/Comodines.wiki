@@ -74,7 +74,7 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Louie Purple](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiebrown.png)  |  Louie (Purple) | Can jump over blocks. |
 
 # Analysis of each level
-* [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design/_edit#jammin-jungle)
+* [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design#jammin-jungle)
 
 The game has five levels or areas in total. An analysis of each one can be found below. The death points are based on the basic bomb explosion. Also we have put a name for each enemy in order to be able to identify them and because of organization matter, due to we haven't found the original names.
 
@@ -117,8 +117,8 @@ The multiple codes for the first area represent the respective sections of that 
 * Final Boss: **7420**
 
 # Gameplay and mechanics
-* [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design/_edit#gameplay)
-* [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design/_edit#mechanics)
+* [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design#gameplay)
+* [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design#mechanics)
 ## Gameplay
 ### Single Player
 The goal of the game is to go through all the stages and defeat every boss, to get to Buggler and reassembling the Spirit Pictures and thereby restoring balance to the world. You play with the famous Bomberman, a man equiped with several bombs. Each level consist of blocks for exploding and some blocks that don't explode. At times you will need the non-exploding blocks as shelter. The blocks that do explode reveal power-ups and eggs. Your character can be upgraded with that power-ups that can change the way you throw bombs, how react, shields bomberman, etc.
