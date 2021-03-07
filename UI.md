@@ -21,4 +21,12 @@ When you enter to a area, there is a message that shows you the area and the wor
 
 ![Starting Stage](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Starting%20Stage.PNG)
 
-If you lose all the lives the game ends and you have to start again, before that there is a sceen that shows you the puntuation you have scored and two message, one if you want to continue you will return to the world selection and start again
+If you lose all the lives the game ends and you have to start again, before that there is a sceen that shows you the puntuation you have scored and two message, one if you want to continue, that will bring you back to the world selection an the other one will bring you back to the into of the game.
+![Game Over Screen](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Game%20Over%20Screen.PNG)
+
+When you finish the game the credits will appear, and show you all the programers and designers that made the game. With a stars background and bomberman driving a spaceship.
+
+![Credits](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Credits.PNG)
+When the credits ends, the end screen will appear and show a message with "the End" after that the intro of the game will appear again.
+![The end](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Credits.PNG)
+
