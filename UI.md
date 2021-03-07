@@ -1,8 +1,8 @@
 * [Game Workflow](https://github.com/Zeta115/Comodines/wiki/UI#game-workflow)
-> - [Start](https://github.com/Zeta115/Comodines/wiki/UI/start)
-> - [In-Game]()
-> - [End Game]()
-* [UI Sprite]()
+> - [Start](https://github.com/Zeta115/Comodines/wiki/UI#start)
+> - [In-Game](https://github.com/Zeta115/Comodines/wiki/UI#in-game)
+> - [End Game](https://github.com/Zeta115/Comodines/wiki/UI#end-game)
+* [UI Sprite](https://github.com/Zeta115/Comodines/wiki/UI#ui-sprite)
 
 # Game Workflow
 [Here](https://github.com/Zeta115/Comodines/tree/main/UI%20Images) you can find all the UI images
@@ -40,4 +40,17 @@ When the credits ends, the end screen will appear and show a message with "the E
 # Ui Sprite
 | Sprite | Image |
 |:-----------:|:-------------:|
+|Area Sprites|![Area Sprites](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Area.png)|
+|World Sprites|![World](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/World%20Selection.png)   ![Worlds](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Worlds.png)|
+|Medal Parts|![Medals](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/medal.png)|
+|Game Over|![Game over](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Game%20Over.png)|
+|Game Over(Character)|![Game Over](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/GameOver%20Character.png)|
+|Start|![Start](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Start.png)|
+|In game-1|![s](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/In%20game%20UI.png)|
+|In game-2(Pause)|![s](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/In%20game%20UI(2).png)|
+|In game-3(Without background)|![s](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/InGame.png)|
+|Main Menu|![Main menu](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Main%20Menu.png)|
+|All Stages|![Stages](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Stages.png)|
+
+
 
