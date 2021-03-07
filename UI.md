@@ -3,6 +3,7 @@
 > - [In-Game](https://github.com/Zeta115/Comodines/wiki/UI#in-game)
 > - [End Game](https://github.com/Zeta115/Comodines/wiki/UI#end-game)
 * [UI Sprite](https://github.com/Zeta115/Comodines/wiki/UI#ui-sprite)
+* [Ui Navegation Map]
 
 # Game Workflow
 [Here](https://github.com/Zeta115/Comodines/tree/main/UI%20Images) you can find all the UI images
@@ -51,6 +52,9 @@ When the credits ends, the end screen will appear and show a message with "the E
 |In game-3(Without background)|![s](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/InGame.png)|
 |Main Menu|![Main menu](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Main%20Menu.png)|
 |All Stages|![Stages](https://github.com/Zeta115/Comodines/blob/main/UI%20Images/Sprites/Stages.png)|
+
+# Ui Navegation Map
+
 
 
 
