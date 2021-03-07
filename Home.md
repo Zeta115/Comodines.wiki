@@ -11,11 +11,11 @@
 
 - [Art](https://github.com/Zeta115/Comodines/wiki/Art)
 
-- [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
+- [Desing](https://github.com/Zeta115/Comodines/wiki/Design)
 
-- [UI](https://github.com/Zeta115/Comodines/wiki/UI#game-workflow)
+- [UI](https://github.com/Zeta115/Comodines/wiki/UI)
 
-- [Audio](https://github.com/Zeta115/Comodines/wiki/Audio#music)
+- [Audio](https://github.com/Zeta115/Comodines/wiki/Audio)
 
 
 
