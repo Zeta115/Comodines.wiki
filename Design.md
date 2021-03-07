@@ -141,10 +141,13 @@ After selecting your character get ready for battle as you are placed in 1 of th
 ### Difficulty
 The difficulty of each level its diferent to every person skill levels, but to generalize, the has a medium difficult. Our team played and tested the entire game and find that the players has more difficulty in passing the level as the stage goes on. This happens because every level is designed to be more difficult than the other one. Higher the level higher the enemies' resistance, mainly bosses that in every level the behavior of each one changes, the mechanics must be changed and the skills to destroy them must be higher deppending on the boss.
 ### Movement
-The game has a cenital view and it fits perfect for this type of game.
+The game has a cenital view and it fits perfect for this type of game and the character can move UP :arrow_up_small:, DOWN :arrow_down_small:, :arrow_backward: LEFT AND RIGHT :arrow_forward:.
 ### Hit points, Score, and Lives
-## Items
-| Character |      Name     |  Information |
+The player has three lives per game and every time he loses one of them the level restarts. When the player loses all lives, all the area restart and it goes to the beginning again. 
+Killing an enemy will grant points to the player and depending on the enemy, the number of points will vary. Some enemies are killed by one hit, but some others will need more than one, especially the bosses.
+
+### Items
+| Image |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
 | ![Bomb](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/bomb.png)  | Bomb | Increases the number of bombs you can lay at any one time by one. |
 | ![Flame](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/items/flame.png)  | Flame | Increases the range of the bomb blasts by one. |
