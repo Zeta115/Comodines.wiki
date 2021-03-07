@@ -1,16 +1,14 @@
 # Content
 * [Narrative Structure](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
-* * [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
-* * [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
+     * [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
+     * [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
 * [Analysis of each level](https://github.com/Zeta115/Comodines/wiki/Design#analysis-of-each-level)
-* * [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design#jammin-jungle)
+     * [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design#jammin-jungle)
 * [Gameplay and mechanics](https://github.com/Zeta115/Comodines/wiki/Design#gameplay-and-mechanics)
-* * [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design#gameplay)
-* * [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design#mechanics)
+     * [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design#gameplay)
+     * [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design#mechanics)
 * [Controls](https://github.com/Zeta115/Comodines/wiki/Design#controls)
 # Narrative Structure
-* [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
-* [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
 
 ## Narrative
 Bomber Planet is a beautiful planet protected by five spirits. Buggler and his Robot Army arrive and destroyed the Spirit Pictures, the sources of the spirits' powers, breaking them into pieces and scattering the pieces. This disrupts the equilibrium of Bomber Planet and causes it to split into five pieces. Bomberman travels the planet, reassembling the Spirit Pictures and thereby restoring balance to the world.
@@ -70,9 +68,13 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 ### Bosses
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
-| ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png)  |  Saru | He controls Bananacher and only takes four hits to defeat. |
-| ![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png)  |  Bananacher | This Enemy is the boss from the first area (Jammin Jungle) and its controlled by Saru. Bananacher itself takes eight hits to destroy. |
-| ![Dragoon](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/dragoon.png)  |  Dragoon/Doragoon (Buggler) | :warning: Final boss :warning: |
+| ![Saru](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/saru.png)  |  Saru | He controls Bananacher and only takes four hits to defeat. Saru moves away from the action, evading Bomberman if he comes within two tile spaces of him, and stopping in intersections of the grid. While sitting still, he operates the controls to Bananacher. If Bomberman is faster than Saru and collides with him, Saru will harm Bomberman on contact. |
+| ![Bananacher](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bananacher.png)  |  Bananacher | This Enemy is the boss from the first area (Jammin Jungle) and its controlled by Saru. Bananacher moves around the room continuously, trying to hurt Bomberman by touching him. Bananacher itself takes eight hits to destroy. |
+| ![Grub Robs](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/grubrobs.png)  |  Grub Robs | He will shoot bubbles from its mouth that can be deadly. If they touch the player they will stun you for a few seconds and they can also block part of a bomb's radius. He can also use his claws to put out the fuse on a bomb as well. He has to be damaged from the side or behind but be careful not to get crushed. When the player is beside him on either side, Grub Robs will look at the player with an angered expression, showing from his yellow anger vein, and charge at them. After several hits he will take on his second form. He moves faster and shoot bubbles in all directions every few seconds. After a few more hits he will be defeated. |
+| ![Pyramid Gan:G](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/pyramid.png)  |  Pyramid Gan:G | Pyramid Gan:G moves at a steady pace, constantly seeking Bomberman. He will hurt Bomberman on contact. Occasionally, he will stop moving and fire an attack. 1. Rocket Punch: Pyramid Gan:G fires both arms as rockets, which fly in in circular patterns toward Bomberman and will harm him on contact. Eventually, they will leave the screen. When they return to the body, he stops moving. This attack will always be fired while Gan:G is facing downward. 2. Jump: When a bomb is nearby, Gan:G may jump to another tile space, evading blasts while in the air and stunning Bomberman when he lands. The stun effect cannot be avoided. 3. Lava: Gan:G shoots three flames from his head, which fall on the ground in different tile spaces. When a flame lands, lava spreads out like a bomb blast, reaching out to two tile spaces from the origin on each side. It will harm Bomberman and detonate bombs on contact. |
+| ![Queen Oyobee](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/queenoyobee.png)  |  Queen Oyobee | Queen Oyobee is easier than most of the other bosses. She moves very slowly, if at all, and will throw her crown which doesn't move very far. Her other attack is where she shoots blue snowflakes at the player to freeze them. She will harm the player on contact. |
+| ![Bagura](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/bagura.png)  |  Bagura | Bagura (alternatively Buglear, Bagulaa, Bugler, Buglar, Buggler, Bugglar, Burglar, or Bagular) is the head of the Robot Army, White Bomberman's nemesis and primary antagonist of many Bomberman games. Bagura is a brilliant (but mad) scientist and a dark magician, having controlled and created many evil creatures such as Bomber-Cyborgs, with the only purpose of conquering the universe. |
+| ![Dragoon](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/dragoon.png)  |  Dragoon/Doragoon (Bagura) | The final boss. It is a giant, red robotic dragon piloted by Bagura himself. He has 3 attacks: Breathes fire and sweeps the area in front of it, fires lasers from its claws four times, two of them fire straight and the other two fire diagonally and the third is to move left to right while also moving its head and long neck left and right. It never moves up or down. It harms Bomberman on collision, but its head has no collision effect.|
 
 ### Other (mounts)
 | Character |      Name     |  Information |
@@ -84,7 +86,6 @@ Bomber Planet is a beautiful planet protected by five spirits. Buggler and his R
 | ![Louie Purple](https://github.com/Zeta115/Comodines/blob/main/Sprites/spritesheet/louiebrown.png)  |  Louie (Purple) | Can jump over blocks. |
 
 # Analysis of each level
-* [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design#jammin-jungle)
 
 The game has five levels or areas in total. An analysis of each one can be found below. The death points are based on the basic bomb explosion. Also we have put a name for each enemy in order to be able to identify them and because of organization matter, due to we haven't found the original names.
 
@@ -127,8 +128,6 @@ The multiple codes for the first area represent the respective sections of that 
 * Final Boss: **7420**
 
 # Gameplay and mechanics
-* [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design#gameplay)
-* [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design#mechanics)
 ## Gameplay
 ### Single Player
 The goal of the game is to go through all the stages and defeat every boss, to get to Buggler and reassembling the Spirit Pictures and thereby restoring balance to the world. You play with the famous Bomberman, a man equiped with several bombs. Each level consist of blocks for exploding and some blocks that don't explode. At times you will need the non-exploding blocks as shelter. The blocks that do explode reveal power-ups and eggs. Your character can be upgraded with that power-ups that can change the way you throw bombs, how react, shields bomberman, etc.
