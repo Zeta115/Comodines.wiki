@@ -60,7 +60,7 @@ The folder with all the sound effects-> [Sound Effects](https://github.com/Zeta1
 - [Mega_Bomberman(16)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(16).wav):
 - [Mega_Bomberman(17)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(17).wav):
 - [Mega_Bomberman(18)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(18).wav):Bomb Explosion 1
-- [Mega_Bomberman(19)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(19).wav):
+- [Mega_Bomberman(19)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(19).wav):Player's Death
 - [Mega_Bomberman(20)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(20).wav):
 - [Mega_Bomberman(21)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(21).wav):
 - [Mega_Bomberman(22)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(22).wav):
