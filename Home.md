@@ -13,7 +13,7 @@
 
 - [Desing](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
 
-- [UI]()
+- [UI](https://github.com/Zeta115/Comodines/wiki/UI#game-workflow)
 
 - [Audio](https://github.com/Zeta115/Comodines/wiki/Audio#music)
 
