@@ -48,10 +48,10 @@ The folder with all the sound effects-> [Sound Effects](https://github.com/Zeta1
 - [Mega_Bomberman(4)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(4).wav):
 - [Mega_Bomberman(5)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(5).wav):
 - [Mega_Bomberman(6)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(6).wav):
-- [Mega_Bomberman(7)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(7).wav):
-- [Mega_Bomberman(8)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(8).wav):
-- [Mega_Bomberman(9)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(9).wav):
-- [Mega_Bomberman(10)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(10).wav):
+- [Mega_Bomberman(7)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(7).wav): Pause
+- [Mega_Bomberman(8)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(8).wav): Exit Pause
+- [Mega_Bomberman(9)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(9).wav): One minute left
+- [Mega_Bomberman(10)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(10).wav): Time's out
 - [Mega_Bomberman(11)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(11).wav):
 - [Mega_Bomberman(12)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(12).wav):
 - [Mega_Bomberman(13)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(13).wav):
