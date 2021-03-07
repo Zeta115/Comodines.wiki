@@ -1,8 +1,13 @@
+# Content
 * [Narrative Structure](https://github.com/Zeta115/Comodines/wiki/Design#narrative-structure)
+* * [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
+* * [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
 * [Analysis of each level](https://github.com/Zeta115/Comodines/wiki/Design#analysis-of-each-level)
+* * [Jammin' Jungle](https://github.com/Zeta115/Comodines/wiki/Design#jammin-jungle)
 * [Gameplay and mechanics](https://github.com/Zeta115/Comodines/wiki/Design#gameplay-and-mechanics)
+* * [Gameplay](https://github.com/Zeta115/Comodines/wiki/Design#gameplay)
+* * [Mechanics](https://github.com/Zeta115/Comodines/wiki/Design#mechanics)
 * [Controls](https://github.com/Zeta115/Comodines/wiki/Design#controls)
-
 # Narrative Structure
 * [Narrative](https://github.com/Zeta115/Comodines/wiki/Design#narrative)
 * [Characters](https://github.com/Zeta115/Comodines/wiki/Design#characters)
