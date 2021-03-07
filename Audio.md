@@ -1,5 +1,5 @@
 * [Music](https://github.com/Zeta115/Comodines/wiki/Audio#music)
-* [Audio Effects](https://github.com/Zeta115/Comodines/wiki/Audio/_edit#audio-effects)
+* [Audio Effects](https://github.com/Zeta115/Comodines/wiki/Audio#audio-effects)
 # Music
 Here's all the music used in Mega Bomberman.
 
