@@ -42,43 +42,43 @@ All the audio effects of Mega Bomberman, separated by categories.
 
 The folder with all the sound effects-> [Sound Effects](https://github.com/Zeta115/Comodines/tree/main/Sound%20Effects)
 ### Main Menu
-- [Mega_Bomberman(1)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(1).wav): Up and down in the main menu 
-- [Mega_Bomberman(2)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(2).wav): Select GameMode
-- [Mega_Bomberman(3)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(3).wav):
-- [Mega_Bomberman(4)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(4).wav):
-- [Mega_Bomberman(5)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(5).wav):
-- [Mega_Bomberman(6)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(6).wav):
-- [Mega_Bomberman(7)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(7).wav): Pause
-- [Mega_Bomberman(8)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(8).wav): Exit Pause
-- [Mega_Bomberman(9)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(9).wav): One minute left
-- [Mega_Bomberman(10)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(10).wav): Time's out
-- [Mega_Bomberman(11)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(11).wav):
-- [Mega_Bomberman(12)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(12).wav):
-- [Mega_Bomberman(13)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(13).wav):
-- [Mega_Bomberman(14)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(14).wav):
-- [Mega_Bomberman(15)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(15).wav):
-- [Mega_Bomberman(16)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(16).wav):
-- [Mega_Bomberman(17)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(17).wav):
-- [Mega_Bomberman(18)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(18).wav):Bomb Explosion 1
-- [Mega_Bomberman(19)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(19).wav):Player's Death
-- [Mega_Bomberman(20)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(20).wav):
-- [Mega_Bomberman(21)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(21).wav):
-- [Mega_Bomberman(22)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(22).wav):
-- [Mega_Bomberman(23)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(23).wav):
-- [Mega_Bomberman(24)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(24).wav):
-- [Mega_Bomberman(25)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(25).wav):
-- [Mega_Bomberman(26)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(26).wav):
-- [Mega_Bomberman(27)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(27).wav):
-- [Mega_Bomberman(28)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(28).wav):
-- [Mega_Bomberman(29)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(29).wav):
-- [Mega_Bomberman(30)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(30).wav):
-- [Mega_Bomberman(31)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(31).wav):
-- [Mega_Bomberman(32)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(32).wav):
-- [Mega_Bomberman(33)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(33).wav):
-- [Mega_Bomberman(34)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(34).wav):
-- [Mega_Bomberman(35)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(35).wav):
-- [Mega_Bomberman(36)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(36).wav):
-- [Mega_Bomberman(37)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(37).wav):
-- [Mega_Bomberman(38)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Bomberman%20'94%20Sound%20Effects%20(38).wav):
+- [Mega_Bomberman(1)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(1).wav): Boss Death 
+- [Mega_Bomberman(2)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(2).wav): Box Dropping
+- [Mega_Bomberman(3)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(3).wav): Monkey Energy
+- [Mega_Bomberman(4)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(4).wav): Monkey Crashing
+- [Mega_Bomberman(5)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(5).wav): Monkey Explosion
+- [Mega_Bomberman(6)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(6).wav): Exit Pause
+- [Mega_Bomberman(7)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(7).wav): Pause
+- [Mega_Bomberman(8)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(8).wav): Menu Movement Sound
+- [Mega_Bomberman(9)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(9).wav): Selection
+- [Mega_Bomberman(10)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(10).wav): Player's Death
+- [Mega_Bomberman(11)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(11).wav): Bomb Exlosion
+- [Mega_Bomberman(12)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(12).wav): Game Over
+- [Mega_Bomberman(13)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(13).wav): Level Complete
+- [Mega_Bomberman(14)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(14).wav): Put Bomb 
+- [Mega_Bomberman(15)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(15).wav): Extra Coins
+- [Mega_Bomberman(16)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(16).wav): Extra Points
+- [Mega_Bomberman(17)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(17).wav): Collect Coins
+- [Mega_Bomberman(18)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(18).wav): Collision with bomb
+- [Mega_Bomberman(19)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(19).wav): Jungle Door
+- [Mega_Bomberman(20)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(20).wav): One minute remaining
+- [Mega_Bomberman(21)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(21).wav): Orb Destroyed
+- [Mega_Bomberman(22)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(22).wav): Time Over
+- [Mega_Bomberman(23)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(23).wav): Collision with bomb 2
+- [Mega_Bomberman(24)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(24).wav): Stage Clear
+- [Mega_Bomberman(25)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(25).wav): Blue Kangaroo
+- [Mega_Bomberman(26)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(26).wav): Green Kangaroo
+- [Mega_Bomberman(27)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(27).wav): Pick Kangaroo
+- [Mega_Bomberman(28)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(28).wav): Pick Powerup
+- [Mega_Bomberman(29)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(29).wav): Pick Kangaroo 2
+- [Mega_Bomberman(30)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(30).wav): Pick Kangaroo 3
+- [Mega_Bomberman(31)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(31).wav): Pick Kangaroo 4
+- [Mega_Bomberman(32)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(32).wav): Purple Kangaroo
+- [Mega_Bomberman(33)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(33).wav): Yellow Kangaroo
+- [Mega_Bomberman(34)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(34).wav): Intro
+- [Mega_Bomberman(35)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(35).wav): Spaceship
+- [Mega_Bomberman(36)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(36).wav): World Complete
+- [Mega_Bomberman(37)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(37).wav): Piece
+- [Mega_Bomberman(38)](https://github.com/Zeta115/Comodines/blob/main/Sound%20Effects/Mega_Bomberman%20(38).wav): Walking Sound (In Area Selection)
 
 
