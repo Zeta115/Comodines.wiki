@@ -117,6 +117,7 @@ The multiple codes for the first area represent the respective sections of that 
 * Final Boss: **7420**
 
 # Gameplay and mechanics
+The goal of the game is to pass all the stages and defeat every boss, to get to Buggler and reassembling the Spirit Pictures and thereby restoring balance to the world.
 ## Items
 | Character |      Name     |  Information |
 |:-----------:|:-------------:|:-------------:|
