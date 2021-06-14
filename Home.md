@@ -34,7 +34,7 @@ In the Mega Drive verion some of the options un the multiplayer mode were delete
 
 ## Team photo
 
-![](https://github.com/Zeta115/Comodines/blob/main/Images/TeamPhoto/TeamPhoto.jpg)
+![](https://github.com/Zeta115/Comodines/blob/main/wiki/Images/TeamPhoto/TeamPhoto.jpg)
 
 ### Names from left to right and Github accounts
 
